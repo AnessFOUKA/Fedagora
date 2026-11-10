@@ -1,0 +1,39 @@
+.SettingsMenuButton{
+    font-family: arial;
+    font-size: 25px;
+    padding-left: 2vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 15vh;
+    background: linear-gradient(
+        135deg,
+        rgba(181, 255, 224, 0.684),
+        rgba(181, 255, 224, 0.366)
+    );
+    background-clip: text;
+    color: transparent;
+    flex-shrink: 0;
+}
+
+@media ((height<544px)){
+    .SettingsMenuButton{
+        height: 43.52px;
+    }
+}
+
+@media ((width<960px)){
+    .SettingsMenuButton{
+        padding-left: 19.2px;
+    }
+}
+
+#SettingsMenuButtonClicked{
+    background: linear-gradient(
+        135deg,
+        rgb(181, 255, 224),
+        rgba(181, 255, 224, 0.366)
+    );
+    background-clip: text;
+    color: transparent;
+}

@@ -1,0 +1,33 @@
+#SettingsMenu{
+    width: 30vw;
+    height: 70vh;
+    margin-top: 14vh;
+    margin-bottom: 14vh;
+    margin-left: 2vw;
+    border: 2px solid rgb(181, 255, 224);
+    border-radius: 15px;
+    background: linear-gradient(
+        135deg,
+        rgba(0, 255, 149, 0.196),
+        rgba(0, 255, 149, 0)
+    );
+    backdrop-filter: blur(24px);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+@media ((width<960px)){
+    #SettingsMenu{
+        width: 288px;
+        margin-left: 19.200px;
+    }
+}
+
+@media ((height<544px)){
+    #SettingsMenu{
+        height: 380.797px;
+        margin-top: 76.160px;
+    }
+}
+

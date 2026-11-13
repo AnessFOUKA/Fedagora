@@ -6,19 +6,13 @@
     flex-direction: column;
     justify-content: center;
     height: 15vh;
-    background: linear-gradient(
-        135deg,
-        rgba(181, 255, 224, 0.684),
-        rgba(181, 255, 224, 0.366)
-    );
-    background-clip: text;
-    color: transparent;
+    color: rgb(192, 255, 229);
     flex-shrink: 0;
 }
 
 @media ((height<544px)){
     .SettingsMenuButton{
-        height: 43.52px;
+        height: 81.594px;
     }
 }
 
@@ -29,11 +23,5 @@
 }
 
 #SettingsMenuButtonClicked{
-    background: linear-gradient(
-        135deg,
-        rgb(181, 255, 224),
-        rgba(181, 255, 224, 0.366)
-    );
-    background-clip: text;
-    color: transparent;
+    color: rgb(0, 255, 149);
 }

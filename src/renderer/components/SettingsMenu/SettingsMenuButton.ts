@@ -7,8 +7,8 @@ function SettingsMenuButton(name: string, callback: ()=>void): HTMLDivElement{
         const settingsMenuButtonClicked=document.getElementById("SettingsMenuButtonClicked");
         if(settingsMenuButtonClicked!=null){
             settingsMenuButtonClicked.id="";
+            settingsMenuButton.id="SettingsMenuButtonClicked";
         }
-        settingsMenuButton.id="SettingsMenuButtonClicked";
     })
 
     return settingsMenuButton;

@@ -1,9 +1,7 @@
+import StandardBox from "../Common/StandardBox.js";
+
 function LogsBox(): HTMLDivElement{
-    const logsBox=document.createElement("div");
-    logsBox.style.width="59vw";
-    logsBox.style.height="30vh";
-    logsBox.style.border="2px solid rgb(153, 0, 255)";
-    logsBox.style.borderRadius="10px";
+    const logsBox=StandardBox("59vw","30vh","2px solid rgb(153, 0, 255)","10px");
     logsBox.style.display="flex";
     logsBox.style.flexDirection="column";
     logsBox.style.fontFamily="arial";

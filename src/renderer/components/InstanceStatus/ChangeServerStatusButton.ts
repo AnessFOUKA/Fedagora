@@ -1,15 +1,13 @@
+import StandardBox from "../Common/StandardBox.js";
+
 function ChangeServerStatusButton(text: string, borderColor: string, textColor: string, callback: ()=>void): HTMLDivElement{
-    const startServerButton=document.createElement("div");
-    startServerButton.style.width="14vw";
-    startServerButton.style.height="5vh";
-    startServerButton.style.borderRadius="6px"
+    const startServerButton=StandardBox("14vw","5vh",`2px solid ${borderColor}`,"6px");
     startServerButton.style.display="flex";
     startServerButton.style.flexDirection="column";
     startServerButton.style.justifyContent="center";
     startServerButton.style.textAlign="center";
     startServerButton.style.flexShrink="0";
     startServerButton.style.color=textColor;
-    startServerButton.style.border=`2px solid ${borderColor}`;
 
     window.addEventListener("resize",()=>{
         if(window.innerWidth<960){

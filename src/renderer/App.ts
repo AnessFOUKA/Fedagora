@@ -36,10 +36,6 @@ function App(): HTMLDivElement{
             settingBox.replaceChildren(InstanceStatus());
         },
         "Database management":()=>{
-            console.log("aaa")
-            const elt=document.createElement("label");
-            elt.innerText="b"
-            settingBox.replaceChildren(elt);
         },
         "Scripts":()=>{
             console.log("aaa")

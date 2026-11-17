@@ -1,15 +1,12 @@
+import StandardBox from "../Common/StandardBox.js";
 import LogsBox from "./LogsBox.js";
 import serverStatusTab from "./serverStatusTab.js";
 
 function InstanceStatus(): HTMLDivElement{
-    const instanceStatus=document.createElement("div");
-
-    instanceStatus.style.width="60vw";
-    instanceStatus.style.height="70vh";
+    const instanceStatus=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
     instanceStatus.style.marginLeft="2vw";
     instanceStatus.style.marginTop="14vh";
     instanceStatus.style.marginBottom="14vh";
-    instanceStatus.style.border="2px solid rgb(0,0,0,0)";
     instanceStatus.style.display="flex";
     instanceStatus.style.flexDirection="column";
     instanceStatus.style.gap="1vh";

@@ -1,12 +1,9 @@
+import StandardBox from "../Common/StandardBox.js";
 import StartServerButton from "./ChangeServerStatusButton.js";
 
 function serverStatusTab(serverName: string, borderColor: string, backgroundColor: string, textColor: string, callback: ()=>void): HTMLDivElement{
-    const serverStatusTab=document.createElement("div");
-
-    serverStatusTab.style.width="58vw";
-    serverStatusTab.style.height="13vh";
+    const serverStatusTab=StandardBox("58vw","13vh",`2px solid ${borderColor}`,"10px");
     serverStatusTab.style.flexShrink="0";
-    serverStatusTab.style.borderRadius="10px";
     serverStatusTab.style.paddingLeft="1vw";
     serverStatusTab.style.paddingTop="2vh";
     serverStatusTab.style.paddingBottom="2vh";
@@ -16,7 +13,6 @@ function serverStatusTab(serverName: string, borderColor: string, backgroundColo
     serverStatusTab.style.fontFamily="arial";
     serverStatusTab.style.background=backgroundColor;
     serverStatusTab.style.color=textColor;
-    serverStatusTab.style.border=`2px solid ${borderColor}`;
 
     window.addEventListener("resize",()=>{
         if(window.innerWidth<960){

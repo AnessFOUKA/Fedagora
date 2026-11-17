@@ -1,14 +1,11 @@
+import StandardBox from "../Common/StandardBox.js";
 import SettingsMenuButton from "./SettingsMenuButton.js";
 
 function SettingsMenu(buttonsMap: Record<string,()=>void>, defaultButton: string): HTMLDivElement{
-    const settingsMenu=document.createElement("div");
-    settingsMenu.style.width="30vw";
+    const settingsMenu=StandardBox("30vw","70vh","2px solid rgb(181, 255, 224)","15px");
     settingsMenu.style.marginLeft="2vw";
-    settingsMenu.style.height="70vh";
     settingsMenu.style.marginTop="14vh";
     settingsMenu.style.marginBottom="14vh";
-    settingsMenu.style.border="2px solid rgb(181, 255, 224)";
-    settingsMenu.style.borderRadius="15px";
     settingsMenu.style.background=`
         linear-gradient(
             135deg,

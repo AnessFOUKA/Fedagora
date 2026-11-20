@@ -1,33 +1,18 @@
+import StandardBox from "./components/Common/StandardBox.js";
+import DatabaseManagement from "./components/DatabaseManagement/DatabaseManagement.js";
 import InstanceStatus from "./components/InstanceStatus/InstanceStatus.js";
 import SettingsMenu from "./components/SettingsMenu/SettingsMenu.js";
 
 function App(): HTMLDivElement{
-    const app=document.createElement("div");
-    app.style.width="100vw";
-    app.style.height="100vh";
-    app.style.background=`
+    const app=StandardBox("100vw","100vh","none","0px",`
         linear-gradient(
             135deg,
             rgb(42, 42, 42),
             rgb(0, 0, 0)
         )
-    `;
+    `);
     app.style.backdropFilter="blur(24px)";
-    app.style.display="flex";
-
-    window.addEventListener("resize",()=>{
-        if(window.innerWidth<960){
-            app.style.width="960px";
-        }else{
-            app.style.width="100vw";
-        }
-
-        if(window.innerHeight<544){
-            app.style.height="544px";
-        }else{
-            app.style.height="100vh";
-        }
-    })
+    app.style.flexDirection="row";
 
     const settingBox=document.createElement("div");
 
@@ -36,6 +21,7 @@ function App(): HTMLDivElement{
             settingBox.replaceChildren(InstanceStatus());
         },
         "Database management":()=>{
+            settingBox.replaceChildren(DatabaseManagement());
         },
         "Scripts":()=>{
             console.log("aaa")

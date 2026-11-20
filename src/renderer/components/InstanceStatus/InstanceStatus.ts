@@ -7,32 +7,30 @@ function InstanceStatus(): HTMLDivElement{
     instanceStatus.style.marginLeft="2vw";
     instanceStatus.style.marginTop="14vh";
     instanceStatus.style.marginBottom="14vh";
-    instanceStatus.style.display="flex";
-    instanceStatus.style.flexDirection="column";
     instanceStatus.style.gap="1vh";
     instanceStatus.style.justifyContent="center";
-
-    window.addEventListener("resize",()=>{
+    
+    function setDynamicDimensions(): void{
         if(window.innerWidth<960){
-            instanceStatus.style.width="576px";
             instanceStatus.style.marginLeft="19.2px";
         }else{
-            instanceStatus.style.width="60vw";
             instanceStatus.style.marginLeft="2vw";
         }
 
         if(window.innerHeight<544){
-            instanceStatus.style.height="380.797px";
             instanceStatus.style.marginTop="76.160px";
             instanceStatus.style.marginBottom="76.160px";
             instanceStatus.style.gap="5.44px";
         }else{
-            instanceStatus.style.height="70vh";
             instanceStatus.style.marginTop="14vh";
             instanceStatus.style.marginBottom="14vh";
             instanceStatus.style.gap="1vh";
         }
-    })
+    }
+
+    setDynamicDimensions();
+
+    window.addEventListener("resize",setDynamicDimensions);
 
     instanceStatus.appendChild(serverStatusTab("Websocket API","rgb(255, 211, 124)",`
             linear-gradient(

@@ -2,39 +2,35 @@ import StandardBox from "../Common/StandardBox.js";
 import StartServerButton from "./ChangeServerStatusButton.js";
 
 function serverStatusTab(serverName: string, borderColor: string, backgroundColor: string, textColor: string, callback: ()=>void): HTMLDivElement{
-    const serverStatusTab=StandardBox("58vw","13vh",`2px solid ${borderColor}`,"10px");
+    const serverStatusTab=StandardBox("58vw","13vh",`2px solid ${borderColor}`,"10px",backgroundColor);
     serverStatusTab.style.flexShrink="0";
     serverStatusTab.style.paddingLeft="1vw";
     serverStatusTab.style.paddingTop="2vh";
     serverStatusTab.style.paddingBottom="2vh";
-    serverStatusTab.style.display="flex";
-    serverStatusTab.style.flexDirection="column";
     serverStatusTab.style.gap="0.5vh";
     serverStatusTab.style.fontFamily="arial";
-    serverStatusTab.style.background=backgroundColor;
     serverStatusTab.style.color=textColor;
 
-    window.addEventListener("resize",()=>{
+    function  setDynamicDimensions(){
         if(window.innerWidth<960){
-            serverStatusTab.style.width="556.797px";
             serverStatusTab.style.paddingLeft="9.600px";
         }else{
-            serverStatusTab.style.width="58vw";
             serverStatusTab.style.paddingLeft="1vw";
         }
 
         if(window.innerHeight<544){
-            serverStatusTab.style.height="70.719px";
             serverStatusTab.style.paddingTop="10.880px";
             serverStatusTab.style.paddingBottom="10.880px";
             serverStatusTab.style.gap="2.72px";
         }else{
-            serverStatusTab.style.height="13vh";
             serverStatusTab.style.paddingTop="2vh";
             serverStatusTab.style.paddingBottom="2vh";
             serverStatusTab.style.gap="0.5vh";
         }
-    })
+    }
+
+    setDynamicDimensions();
+    window.addEventListener("resize",setDynamicDimensions);
 
     const serverNameElement=document.createElement("label");
     serverNameElement.innerText=serverName;

@@ -1,9 +1,7 @@
 import StandardBox from "../Common/StandardBox.js";
-import ButtonsBox from "./advancedInterface/ButtonsBox.js";
-import InputBox from "./advancedInterface/inputBox.js";
-import OutputBox from "./advancedInterface/OutputBox.js";
-
-type InterfaceMode="easy" | "advanced";
+import ButtonsBox from "./ButtonsBox.js";
+import InputBox from "./inputBox.js";
+import OutputBox from "./OutputBox.js";
 
 function DatabaseManagement(): HTMLDivElement{
     const databaseManagement=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
@@ -11,19 +9,10 @@ function DatabaseManagement(): HTMLDivElement{
     databaseManagement.style.marginTop="14vh";
     databaseManagement.style.marginBottom="14vh";
     databaseManagement.style.justifyContent="center";
-
-    function setInterfaceMode(interfaceMode: InterfaceMode): void{
-        if(interfaceMode=="advanced"){
-            databaseManagement.style.display="flex";
-            databaseManagement.style.flexDirection="column";
-            databaseManagement.style.gap="1vh";
-            databaseManagement.appendChild(OutputBox());
-            databaseManagement.appendChild(InputBox());
-            databaseManagement.appendChild(ButtonsBox());
-        }else{
-
-        }
-    }
+    databaseManagement.style.gap="1vh";
+    databaseManagement.appendChild(OutputBox());
+    databaseManagement.appendChild(InputBox());
+    databaseManagement.appendChild(ButtonsBox());
 
     function setDynamicDimensions(): void{
         if(innerWidth<960){
@@ -43,7 +32,6 @@ function DatabaseManagement(): HTMLDivElement{
         }
     }
 
-    setInterfaceMode("advanced");
     setDynamicDimensions();
 
     window.addEventListener("resize",setDynamicDimensions);

@@ -1,5 +1,5 @@
-import StandardBox from "../../Common/StandardBox.js";
-import StandardButton from "../../Common/StandardButton.js";
+import StandardBox from "../Common/StandardBox.js";
+import StandardButton from "../Common/StandardButton.js";
 
 function ButtonsBox(): HTMLDivElement{
     const buttonsBox=StandardBox("60vw","20vh","2px solid rgb(255, 0, 217)","10px",`

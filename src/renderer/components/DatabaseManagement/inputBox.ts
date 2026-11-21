@@ -1,4 +1,4 @@
-import StandardBox from "../../Common/StandardBox.js";
+import StandardBox from "../Common/StandardBox.js";
 
 function InputBox(): HTMLDivElement{
     const inputBox=StandardBox("60vw","23vh","2px solid rgb(255, 166, 0)","10px",

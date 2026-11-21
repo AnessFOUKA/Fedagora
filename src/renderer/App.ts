@@ -23,7 +23,7 @@ function App(): HTMLDivElement{
         "Database management":()=>{
             settingBox.replaceChildren(DatabaseManagement());
         },
-        "Scripts":()=>{
+        "Scripts management":()=>{
             console.log("aaa")
             const elt=document.createElement("label");
             elt.innerText="c"

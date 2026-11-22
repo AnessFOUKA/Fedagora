@@ -1,0 +1,2569 @@
+{
+  "@electron-internal/extract-zip@1.0.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/extract-zip",
+    "path": "./node_modules/@electron-internal/extract-zip",
+    "licenseFile": "./node_modules/@electron-internal/extract-zip/LICENSE"
+  },
+  "@electron/asar@3.4.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/asar",
+    "path": "./node_modules/@electron/asar",
+    "licenseFile": "./node_modules/@electron/asar/LICENSE.md"
+  },
+  "@electron/fuses@1.8.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/fuses",
+    "publisher": "Electron Community",
+    "path": "./node_modules/@electron/fuses",
+    "licenseFile": "./node_modules/@electron/fuses/LICENSE"
+  },
+  "@electron/get@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/get",
+    "publisher": "Samuel Attard",
+    "path": "./node_modules/app-builder-lib/node_modules/@electron/get",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/@electron/get/LICENSE"
+  },
+  "@electron/get@5.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/get",
+    "publisher": "Samuel Attard",
+    "path": "./node_modules/@electron/get",
+    "licenseFile": "./node_modules/@electron/get/LICENSE"
+  },
+  "@electron/notarize@2.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/notarize",
+    "publisher": "Samuel Attard",
+    "path": "./node_modules/@electron/notarize",
+    "licenseFile": "./node_modules/@electron/notarize/LICENSE"
+  },
+  "@electron/osx-sign@1.3.3": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/electron/osx-sign",
+    "publisher": "electron",
+    "path": "./node_modules/@electron/osx-sign",
+    "licenseFile": "./node_modules/@electron/osx-sign/LICENSE"
+  },
+  "@electron/rebuild@4.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/rebuild",
+    "path": "./node_modules/@electron/rebuild",
+    "licenseFile": "./node_modules/@electron/rebuild/LICENSE"
+  },
+  "@electron/universal@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/universal",
+    "publisher": "Samuel Attard",
+    "path": "./node_modules/@electron/universal",
+    "licenseFile": "./node_modules/@electron/universal/LICENSE"
+  },
+  "@electron/windows-sign@1.2.2": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/electron/windows-sign",
+    "publisher": "Felix Rieseberg",
+    "email": "felix@felixrieseberg.com",
+    "path": "./node_modules/@electron/windows-sign",
+    "licenseFile": "./node_modules/@electron/windows-sign/LICENSE"
+  },
+  "@exodus/bytes@1.16.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ExodusOSS/bytes",
+    "publisher": "Exodus Movement, Inc.",
+    "path": "./node_modules/@exodus/bytes",
+    "licenseFile": "./node_modules/@exodus/bytes/LICENSE"
+  },
+  "@isaacs/fs-minipass@4.0.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/fs-minipass",
+    "publisher": "Isaac Z. Schlueter",
+    "path": "./node_modules/@isaacs/fs-minipass",
+    "licenseFile": "./node_modules/@isaacs/fs-minipass/LICENSE"
+  },
+  "@jridgewell/resolve-uri@3.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/resolve-uri",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "./node_modules/@jridgewell/resolve-uri",
+    "licenseFile": "./node_modules/@jridgewell/resolve-uri/LICENSE"
+  },
+  "@jridgewell/sourcemap-codec@1.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "./node_modules/@jridgewell/sourcemap-codec",
+    "licenseFile": "./node_modules/@jridgewell/sourcemap-codec/LICENSE"
+  },
+  "@jridgewell/trace-mapping@0.3.31": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jridgewell/sourcemaps",
+    "publisher": "Justin Ridgewell",
+    "email": "justin@ridgewell.name",
+    "path": "./node_modules/@jridgewell/trace-mapping",
+    "licenseFile": "./node_modules/@jridgewell/trace-mapping/LICENSE"
+  },
+  "@malept/cross-spawn-promise@2.0.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/malept/cross-spawn-promise",
+    "publisher": "Mark Lee",
+    "path": "./node_modules/@malept/cross-spawn-promise",
+    "licenseFile": "./node_modules/@malept/cross-spawn-promise/LICENSE"
+  },
+  "@malept/flatpak-bundler@0.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/malept/flatpak-bundler",
+    "publisher": "Matt Watson",
+    "email": "mattdangerw@gmail.com",
+    "path": "./node_modules/@malept/flatpak-bundler",
+    "licenseFile": "./node_modules/@malept/flatpak-bundler/LICENSE"
+  },
+  "@noble/hashes@1.8.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/paulmillr/noble-hashes",
+    "publisher": "Paul Miller",
+    "url": "https://paulmillr.com",
+    "path": "./node_modules/@noble/hashes",
+    "licenseFile": "./node_modules/@noble/hashes/LICENSE"
+  },
+  "@oxc-project/types@0.156.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/oxc-project/oxc",
+    "publisher": "Boshen and oxc contributors",
+    "path": "./node_modules/@oxc-project/types",
+    "licenseFile": "./node_modules/@oxc-project/types/LICENSE"
+  },
+  "@peculiar/asn1-schema@2.11.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/asn1-schema",
+    "publisher": "PeculiarVentures, LLC",
+    "path": "./node_modules/@peculiar/asn1-schema",
+    "licenseFile": "./node_modules/@peculiar/asn1-schema/LICENSE"
+  },
+  "@peculiar/json-schema@1.1.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/json-schema",
+    "publisher": "PeculiarVentures, Inc",
+    "path": "./node_modules/@peculiar/json-schema",
+    "licenseFile": "./node_modules/@peculiar/json-schema/LICENSE"
+  },
+  "@peculiar/utils@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/pvtsutils",
+    "publisher": "PeculiarVentures",
+    "path": "./node_modules/@peculiar/utils",
+    "licenseFile": "./node_modules/@peculiar/utils/LICENSE"
+  },
+  "@peculiar/webcrypto@1.7.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/webcrypto",
+    "publisher": "PeculiarVentures",
+    "path": "./node_modules/@peculiar/webcrypto",
+    "licenseFile": "./node_modules/@peculiar/webcrypto/LICENSE.md"
+  },
+  "@rolldown/binding-linux-x64-gnu@1.2.16": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rolldown/rolldown",
+    "path": "./node_modules/@rolldown/binding-linux-x64-gnu",
+    "licenseFile": "./node_modules/@rolldown/binding-linux-x64-gnu/README.md"
+  },
+  "@rolldown/pluginutils@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rolldown/plugins",
+    "path": "./node_modules/@rolldown/pluginutils",
+    "licenseFile": "./node_modules/@rolldown/pluginutils/LICENSE"
+  },
+  "@sindresorhus/is@4.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/is",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/@sindresorhus/is",
+    "licenseFile": "./node_modules/@sindresorhus/is/license"
+  },
+  "@szmarczak/http-timer@4.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/szmarczak/http-timer",
+    "publisher": "Szymon Marczak",
+    "path": "./node_modules/@szmarczak/http-timer",
+    "licenseFile": "./node_modules/@szmarczak/http-timer/LICENSE"
+  },
+  "@types/cacheable-request@6.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/cacheable-request",
+    "licenseFile": "./node_modules/@types/cacheable-request/LICENSE"
+  },
+  "@types/chai@5.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/chai",
+    "licenseFile": "./node_modules/@types/chai/LICENSE"
+  },
+  "@types/debug@4.1.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/debug",
+    "licenseFile": "./node_modules/@types/debug/LICENSE"
+  },
+  "@types/deep-eql@4.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/deep-eql",
+    "licenseFile": "./node_modules/@types/deep-eql/LICENSE"
+  },
+  "@types/estree@1.0.10": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/estree",
+    "licenseFile": "./node_modules/@types/estree/LICENSE"
+  },
+  "@types/fs-extra@9.0.13": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/fs-extra",
+    "licenseFile": "./node_modules/@types/fs-extra/LICENSE"
+  },
+  "@types/http-cache-semantics@4.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/http-cache-semantics",
+    "licenseFile": "./node_modules/@types/http-cache-semantics/LICENSE"
+  },
+  "@types/keyv@3.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/keyv",
+    "licenseFile": "./node_modules/@types/keyv/LICENSE"
+  },
+  "@types/ms@2.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/ms",
+    "licenseFile": "./node_modules/@types/ms/LICENSE"
+  },
+  "@types/node@24.19.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/node",
+    "licenseFile": "./node_modules/@types/node/LICENSE"
+  },
+  "@types/responselike@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/DefinitelyTyped/DefinitelyTyped",
+    "path": "./node_modules/@types/responselike",
+    "licenseFile": "./node_modules/@types/responselike/LICENSE"
+  },
+  "@typescript/typescript-linux-x64@7.0.2": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/microsoft/TypeScript",
+    "publisher": "Microsoft Corp.",
+    "path": "./node_modules/@typescript/typescript-linux-x64",
+    "licenseFile": "./node_modules/@typescript/typescript-linux-x64/LICENSE",
+    "noticeFile": "./node_modules/@typescript/typescript-linux-x64/NOTICE.txt"
+  },
+  "@vitest/mocker@5.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "./node_modules/@vitest/mocker",
+    "licenseFile": "./node_modules/@vitest/mocker/LICENSE"
+  },
+  "@vitest/spy@5.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "path": "./node_modules/@vitest/spy",
+    "licenseFile": "./node_modules/@vitest/spy/LICENSE"
+  },
+  "@xmldom/xmldom@0.8.15": {
+    "licenses": "MIT",
+    "repository": "https://github.com/xmldom/xmldom",
+    "path": "./node_modules/@xmldom/xmldom",
+    "licenseFile": "./node_modules/@xmldom/xmldom/LICENSE"
+  },
+  "abbrev@4.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/abbrev-js",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/abbrev",
+    "licenseFile": "./node_modules/abbrev/LICENSE"
+  },
+  "agent-base@7.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "./node_modules/agent-base",
+    "licenseFile": "./node_modules/agent-base/LICENSE"
+  },
+  "ajv@8.20.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ajv-validator/ajv",
+    "publisher": "Evgeny Poberezkin",
+    "path": "./node_modules/ajv",
+    "licenseFile": "./node_modules/ajv/LICENSE"
+  },
+  "ansi-regex@5.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-regex",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/ansi-regex",
+    "licenseFile": "./node_modules/ansi-regex/license"
+  },
+  "ansi-styles@4.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/ansi-styles",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/ansi-styles",
+    "licenseFile": "./node_modules/ansi-styles/license"
+  },
+  "app-builder-lib@26.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/app-builder-lib",
+    "licenseFile": "./node_modules/app-builder-lib/README.md"
+  },
+  "argparse@2.0.1": {
+    "licenses": "Python-2.0",
+    "repository": "https://github.com/nodeca/argparse",
+    "path": "./node_modules/argparse",
+    "licenseFile": "./node_modules/argparse/LICENSE"
+  },
+  "asn1js@3.1.0": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/PeculiarVentures/ASN1.js",
+    "publisher": "Yury Strozhevsky",
+    "email": "yury@strozhevsky.com",
+    "path": "./node_modules/asn1js",
+    "licenseFile": "./node_modules/asn1js/LICENSE"
+  },
+  "assertion-error@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/assertion-error",
+    "publisher": "Jake Luer",
+    "email": "jake@qualiancy.com",
+    "url": "http://qualiancy.com",
+    "path": "./node_modules/assertion-error",
+    "licenseFile": "./node_modules/assertion-error/LICENSE"
+  },
+  "async-exit-hook@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tapppi/async-exit-hook",
+    "publisher": "Tapani Moilanen",
+    "email": "moilanen.tapani@gmail.com",
+    "url": "https://github.com/tapppi",
+    "path": "./node_modules/async-exit-hook",
+    "licenseFile": "./node_modules/async-exit-hook/license"
+  },
+  "async@3.2.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/caolan/async",
+    "publisher": "Caolan McMahon",
+    "path": "./node_modules/async",
+    "licenseFile": "./node_modules/async/LICENSE"
+  },
+  "asynckit@0.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/alexindigo/asynckit",
+    "publisher": "Alex Indigo",
+    "email": "iam@alexindigo.com",
+    "path": "./node_modules/asynckit",
+    "licenseFile": "./node_modules/asynckit/LICENSE"
+  },
+  "at-least-node@1.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/RyanZim/at-least-node",
+    "publisher": "Ryan Zimmerman",
+    "email": "opensrc@ryanzim.com",
+    "path": "./node_modules/at-least-node",
+    "licenseFile": "./node_modules/at-least-node/LICENSE"
+  },
+  "aws4@1.13.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mhart/aws4",
+    "publisher": "Michael Hart",
+    "email": "michael.hart.au@gmail.com",
+    "url": "https://github.com/mhart",
+    "path": "./node_modules/aws4",
+    "licenseFile": "./node_modules/aws4/LICENSE"
+  },
+  "balanced-match@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/balanced-match",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "./node_modules/glob/node_modules/balanced-match",
+    "licenseFile": "./node_modules/glob/node_modules/balanced-match/LICENSE.md"
+  },
+  "balanced-match@4.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/balanced-match",
+    "path": "./node_modules/balanced-match",
+    "licenseFile": "./node_modules/balanced-match/LICENSE.md"
+  },
+  "base64-js@1.5.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/beatgammit/base64-js",
+    "publisher": "T. Jameson Little",
+    "email": "t.jameson.little@gmail.com",
+    "path": "./node_modules/base64-js",
+    "licenseFile": "./node_modules/base64-js/LICENSE"
+  },
+  "bcp-47-match@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wooorm/bcp-47-match",
+    "publisher": "Titus Wormer",
+    "email": "tituswormer@gmail.com",
+    "url": "https://wooorm.com",
+    "path": "./node_modules/bcp-47-match",
+    "licenseFile": "./node_modules/bcp-47-match/license"
+  },
+  "bcp-47@2.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wooorm/bcp-47",
+    "publisher": "Titus Wormer",
+    "email": "tituswormer@gmail.com",
+    "url": "https://wooorm.com",
+    "path": "./node_modules/bcp-47",
+    "licenseFile": "./node_modules/bcp-47/license"
+  },
+  "bluebird@3.7.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/petkaantonov/bluebird",
+    "publisher": "Petka Antonov",
+    "email": "petka_antonov@hotmail.com",
+    "url": "http://github.com/petkaantonov/",
+    "path": "./node_modules/bluebird",
+    "licenseFile": "./node_modules/bluebird/LICENSE"
+  },
+  "boolean@3.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/thenativeweb/boolean",
+    "path": "./node_modules/boolean",
+    "licenseFile": "./node_modules/boolean/LICENSE.txt"
+  },
+  "brace-expansion@1.1.21": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "./node_modules/glob/node_modules/brace-expansion",
+    "licenseFile": "./node_modules/glob/node_modules/brace-expansion/LICENSE"
+  },
+  "brace-expansion@2.1.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "./node_modules/@electron/universal/node_modules/brace-expansion",
+    "licenseFile": "./node_modules/@electron/universal/node_modules/brace-expansion/LICENSE"
+  },
+  "brace-expansion@5.0.12": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/brace-expansion",
+    "path": "./node_modules/brace-expansion",
+    "licenseFile": "./node_modules/brace-expansion/LICENSE"
+  },
+  "buffer-from@1.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/LinusU/buffer-from",
+    "path": "./node_modules/buffer-from",
+    "licenseFile": "./node_modules/buffer-from/LICENSE"
+  },
+  "builder-util-runtime@9.7.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/builder-util-runtime",
+    "licenseFile": "./node_modules/builder-util-runtime/LICENSE"
+  },
+  "builder-util@26.16.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/builder-util",
+    "licenseFile": "./node_modules/builder-util/LICENSE"
+  },
+  "bytestreamjs@2.0.1": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/PeculiarVentures/ByteStream.js",
+    "publisher": "Yury Strozhevsky",
+    "email": "yury@strozhevsky.com",
+    "path": "./node_modules/bytestreamjs",
+    "licenseFile": "./node_modules/bytestreamjs/LICENSE"
+  },
+  "cacheable-lookup@5.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/szmarczak/cacheable-lookup",
+    "publisher": "Szymon Marczak",
+    "path": "./node_modules/cacheable-lookup",
+    "licenseFile": "./node_modules/cacheable-lookup/LICENSE"
+  },
+  "cacheable-request@7.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lukechilds/cacheable-request",
+    "publisher": "Luke Childs",
+    "email": "lukechilds123@gmail.com",
+    "url": "http://lukechilds.co.uk",
+    "path": "./node_modules/cacheable-request",
+    "licenseFile": "./node_modules/cacheable-request/LICENSE"
+  },
+  "call-bind-apply-helpers@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/call-bind-apply-helpers",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/call-bind-apply-helpers",
+    "licenseFile": "./node_modules/call-bind-apply-helpers/LICENSE"
+  },
+  "chai@6.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chaijs/chai",
+    "publisher": "Jake Luer",
+    "email": "jake@alogicalparadox.com",
+    "path": "./node_modules/chai",
+    "licenseFile": "./node_modules/chai/LICENSE"
+  },
+  "chalk@4.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/chalk",
+    "path": "./node_modules/chalk",
+    "licenseFile": "./node_modules/chalk/license"
+  },
+  "chownr@3.0.0": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/chownr",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/chownr",
+    "licenseFile": "./node_modules/chownr/LICENSE.md"
+  },
+  "chromium-pickle-js@0.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/node-chromium-pickle-js",
+    "path": "./node_modules/chromium-pickle-js",
+    "licenseFile": "./node_modules/chromium-pickle-js/README.md"
+  },
+  "ci-info@4.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/watson/ci-info",
+    "publisher": "Thomas Watson Steen",
+    "email": "w@tson.dk",
+    "url": "https://twitter.com/wa7son",
+    "path": "./node_modules/app-builder-lib/node_modules/ci-info",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/ci-info/LICENSE"
+  },
+  "ci-info@4.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/watson/ci-info",
+    "publisher": "Thomas Watson Steen",
+    "email": "w@tson.dk",
+    "url": "https://twitter.com/wa7son",
+    "path": "./node_modules/ci-info",
+    "licenseFile": "./node_modules/ci-info/LICENSE"
+  },
+  "cliui@8.0.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/yargs/cliui",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "./node_modules/cliui",
+    "licenseFile": "./node_modules/cliui/LICENSE.txt"
+  },
+  "clone-response@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/clone-response",
+    "publisher": "Luke Childs",
+    "email": "lukechilds123@gmail.com",
+    "url": "http://lukechilds.co.uk",
+    "path": "./node_modules/clone-response",
+    "licenseFile": "./node_modules/clone-response/LICENSE"
+  },
+  "color-convert@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Qix-/color-convert",
+    "publisher": "Heather Arthur",
+    "email": "fayearthur@gmail.com",
+    "path": "./node_modules/color-convert",
+    "licenseFile": "./node_modules/color-convert/LICENSE"
+  },
+  "color-name@1.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/colorjs/color-name",
+    "publisher": "DY",
+    "email": "dfcreative@gmail.com",
+    "path": "./node_modules/color-name",
+    "licenseFile": "./node_modules/color-name/LICENSE"
+  },
+  "combined-stream@1.0.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/felixge/node-combined-stream",
+    "publisher": "Felix Geisendörfer",
+    "email": "felix@debuggable.com",
+    "url": "http://debuggable.com/",
+    "path": "./node_modules/combined-stream",
+    "licenseFile": "./node_modules/combined-stream/License"
+  },
+  "commander@5.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tj/commander.js",
+    "publisher": "TJ Holowaychuk",
+    "email": "tj@vision-media.ca",
+    "path": "./node_modules/commander",
+    "licenseFile": "./node_modules/commander/LICENSE"
+  },
+  "commander@9.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tj/commander.js",
+    "publisher": "TJ Holowaychuk",
+    "email": "tj@vision-media.ca",
+    "path": "./node_modules/postject/node_modules/commander",
+    "licenseFile": "./node_modules/postject/node_modules/commander/LICENSE"
+  },
+  "compare-version@0.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kevva/compare-version",
+    "publisher": "Kevin Mårtensson",
+    "email": "kevinmartensson@gmail.com",
+    "url": "https://github.com/kevva",
+    "path": "./node_modules/compare-version",
+    "licenseFile": "./node_modules/compare-version/README.md"
+  },
+  "concat-map@0.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/substack/node-concat-map",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "./node_modules/concat-map",
+    "licenseFile": "./node_modules/concat-map/LICENSE"
+  },
+  "core-util-is@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/isaacs/core-util-is",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/core-util-is",
+    "licenseFile": "./node_modules/core-util-is/LICENSE"
+  },
+  "cross-dirname@0.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/JumpLink/cross-dirname",
+    "path": "./node_modules/cross-dirname",
+    "licenseFile": "./node_modules/cross-dirname/README.md"
+  },
+  "cross-spawn@7.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/moxystudio/node-cross-spawn",
+    "publisher": "André Cruz",
+    "email": "andre@moxy.studio",
+    "path": "./node_modules/cross-spawn",
+    "licenseFile": "./node_modules/cross-spawn/LICENSE"
+  },
+  "data-urls@8.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/data-urls",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "./node_modules/data-urls",
+    "licenseFile": "./node_modules/data-urls/LICENSE.txt"
+  },
+  "debug@4.4.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/debug-js/debug",
+    "publisher": "Josh Junon",
+    "url": "https://github.com/qix-",
+    "path": "./node_modules/debug",
+    "licenseFile": "./node_modules/debug/LICENSE"
+  },
+  "decimal.js@10.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/MikeMcl/decimal.js",
+    "publisher": "Michael Mclaughlin",
+    "email": "M8ch88l@gmail.com",
+    "path": "./node_modules/decimal.js",
+    "licenseFile": "./node_modules/decimal.js/LICENCE.md"
+  },
+  "decompress-response@6.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/decompress-response",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/decompress-response",
+    "licenseFile": "./node_modules/decompress-response/license"
+  },
+  "defer-to-connect@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/szmarczak/defer-to-connect",
+    "publisher": "Szymon Marczak",
+    "path": "./node_modules/defer-to-connect",
+    "licenseFile": "./node_modules/defer-to-connect/LICENSE"
+  },
+  "define-data-property@1.1.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/define-data-property",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/define-data-property",
+    "licenseFile": "./node_modules/define-data-property/LICENSE"
+  },
+  "define-properties@1.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/define-properties",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/define-properties",
+    "licenseFile": "./node_modules/define-properties/LICENSE"
+  },
+  "delayed-stream@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/felixge/node-delayed-stream",
+    "publisher": "Felix Geisendörfer",
+    "email": "felix@debuggable.com",
+    "url": "http://debuggable.com/",
+    "path": "./node_modules/delayed-stream",
+    "licenseFile": "./node_modules/delayed-stream/License"
+  },
+  "detect-libc@2.1.2": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/lovell/detect-libc",
+    "publisher": "Lovell Fuller",
+    "email": "npm@lovell.info",
+    "path": "./node_modules/detect-libc",
+    "licenseFile": "./node_modules/detect-libc/LICENSE"
+  },
+  "detect-node@2.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/iliakan/detect-node",
+    "publisher": "Ilya Kantor",
+    "path": "./node_modules/detect-node",
+    "licenseFile": "./node_modules/detect-node/LICENSE"
+  },
+  "dir-compare@4.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/gliviu/dir-compare",
+    "publisher": "Liviu Grigorescu",
+    "path": "./node_modules/dir-compare",
+    "licenseFile": "./node_modules/dir-compare/LICENSE"
+  },
+  "dmg-builder@26.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/dmg-builder",
+    "licenseFile": "./node_modules/dmg-builder/readme.md"
+  },
+  "dotenv-expand@11.0.7": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/motdotla/dotenv-expand",
+    "publisher": "motdotla",
+    "path": "./node_modules/dotenv-expand",
+    "licenseFile": "./node_modules/dotenv-expand/LICENSE"
+  },
+  "dotenv@16.6.1": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/motdotla/dotenv",
+    "path": "./node_modules/dotenv",
+    "licenseFile": "./node_modules/dotenv/LICENSE"
+  },
+  "dunder-proto@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/es-shims/dunder-proto",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/dunder-proto",
+    "licenseFile": "./node_modules/dunder-proto/LICENSE"
+  },
+  "duplexer2@0.1.4": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/deoxxa/duplexer2",
+    "publisher": "Conrad Pankoff",
+    "email": "deoxxa@fknsrs.biz",
+    "url": "http://www.fknsrs.biz/",
+    "path": "./node_modules/duplexer2",
+    "licenseFile": "./node_modules/duplexer2/LICENSE.md"
+  },
+  "ejs@3.1.10": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/mde/ejs",
+    "publisher": "Matthew Eernisse",
+    "email": "mde@fleegix.org",
+    "url": "http://fleegix.org",
+    "path": "./node_modules/ejs",
+    "licenseFile": "./node_modules/ejs/LICENSE"
+  },
+  "electron-builder-squirrel-windows@26.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/electron-builder-squirrel-windows",
+    "licenseFile": "./node_modules/electron-builder-squirrel-windows/LICENSE"
+  },
+  "electron-builder@26.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/electron-builder",
+    "licenseFile": "./node_modules/electron-builder/LICENSE"
+  },
+  "electron-publish@26.18.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron-userland/electron-builder",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/electron-publish",
+    "licenseFile": "./node_modules/electron-publish/LICENSE"
+  },
+  "electron-winstaller@5.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/windows-installer",
+    "path": "./node_modules/electron-winstaller",
+    "licenseFile": "./node_modules/electron-winstaller/LICENSE"
+  },
+  "electron@45.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/electron",
+    "publisher": "Electron Community",
+    "path": "./node_modules/electron",
+    "licenseFile": "./node_modules/electron/LICENSE"
+  },
+  "emoji-regex@8.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/emoji-regex",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "./node_modules/emoji-regex",
+    "licenseFile": "./node_modules/emoji-regex/LICENSE-MIT.txt"
+  },
+  "end-of-stream@1.4.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mafintosh/end-of-stream",
+    "publisher": "Mathias Buus",
+    "email": "mathiasbuus@gmail.com",
+    "path": "./node_modules/end-of-stream",
+    "licenseFile": "./node_modules/end-of-stream/LICENSE"
+  },
+  "entities@9.0.0": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/fb55/entities",
+    "publisher": "Felix Boehm",
+    "email": "me@feedic.com",
+    "path": "./node_modules/entities",
+    "licenseFile": "./node_modules/entities/LICENSE"
+  },
+  "env-paths@2.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/env-paths",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/app-builder-lib/node_modules/env-paths",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/env-paths/license"
+  },
+  "env-paths@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/env-paths",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/env-paths",
+    "licenseFile": "./node_modules/env-paths/license"
+  },
+  "err-code@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/IndigoUnited/js-err-code",
+    "publisher": "IndigoUnited",
+    "email": "hello@indigounited.com",
+    "url": "http://indigounited.com",
+    "path": "./node_modules/err-code",
+    "licenseFile": "./node_modules/err-code/README.md"
+  },
+  "es-define-property@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/es-define-property",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/es-define-property",
+    "licenseFile": "./node_modules/es-define-property/LICENSE"
+  },
+  "es-errors@1.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/es-errors",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/es-errors",
+    "licenseFile": "./node_modules/es-errors/LICENSE"
+  },
+  "es-module-lexer@2.3.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/guybedford/es-module-lexer",
+    "publisher": "Guy Bedford",
+    "path": "./node_modules/es-module-lexer",
+    "licenseFile": "./node_modules/es-module-lexer/LICENSE"
+  },
+  "es-object-atoms@1.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/es-object-atoms",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/es-object-atoms",
+    "licenseFile": "./node_modules/es-object-atoms/LICENSE"
+  },
+  "es-set-tostringtag@2.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/es-shims/es-set-tostringtag",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/es-set-tostringtag",
+    "licenseFile": "./node_modules/es-set-tostringtag/LICENSE"
+  },
+  "es6-error@4.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/bjyoungblood/es6-error",
+    "publisher": "Ben Youngblood",
+    "path": "./node_modules/es6-error",
+    "licenseFile": "./node_modules/es6-error/LICENSE.md"
+  },
+  "escalade@3.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lukeed/escalade",
+    "publisher": "Luke Edwards",
+    "email": "luke.edwards05@gmail.com",
+    "url": "https://lukeed.com",
+    "path": "./node_modules/escalade",
+    "licenseFile": "./node_modules/escalade/license"
+  },
+  "escape-string-regexp@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/escape-string-regexp",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/escape-string-regexp",
+    "licenseFile": "./node_modules/escape-string-regexp/license"
+  },
+  "estree-walker@3.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Rich-Harris/estree-walker",
+    "publisher": "Rich Harris",
+    "path": "./node_modules/estree-walker",
+    "licenseFile": "./node_modules/estree-walker/LICENSE"
+  },
+  "expect-type@1.4.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/mmkal/expect-type",
+    "path": "./node_modules/expect-type",
+    "licenseFile": "./node_modules/expect-type/LICENSE"
+  },
+  "exponential-backoff@3.1.3": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/coveooss/exponential-backoff",
+    "publisher": "Sami Sayegh",
+    "path": "./node_modules/exponential-backoff",
+    "licenseFile": "./node_modules/exponential-backoff/LICENSE"
+  },
+  "fast-deep-equal@3.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/epoberezkin/fast-deep-equal",
+    "publisher": "Evgeny Poberezkin",
+    "path": "./node_modules/fast-deep-equal",
+    "licenseFile": "./node_modules/fast-deep-equal/LICENSE"
+  },
+  "fast-uri@3.1.9": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/fastify/fast-uri",
+    "publisher": "Vincent Le Goff",
+    "email": "vince.legoff@gmail.com",
+    "url": "https://github.com/zekth",
+    "path": "./node_modules/fast-uri",
+    "licenseFile": "./node_modules/fast-uri/LICENSE"
+  },
+  "fdir@6.5.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/thecodrr/fdir",
+    "publisher": "thecodrr",
+    "email": "thecodrr@protonmail.com",
+    "path": "./node_modules/fdir",
+    "licenseFile": "./node_modules/fdir/LICENSE"
+  },
+  "fedagora-server@1.0.0": {
+    "licenses": "MIT",
+    "publisher": "Aness FOUKA",
+    "path": ".",
+    "licenseFile": "./LICENSE"
+  },
+  "filelist@1.0.6": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/mde/filelist",
+    "publisher": "Matthew Eernisse",
+    "email": "mde@fleegix.org",
+    "url": "http://fleegix.org",
+    "path": "./node_modules/filelist",
+    "licenseFile": "./node_modules/filelist/README.md"
+  },
+  "form-data@4.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/form-data/form-data",
+    "publisher": "Felix Geisendörfer",
+    "email": "felix@debuggable.com",
+    "url": "http://debuggable.com/",
+    "path": "./node_modules/form-data",
+    "licenseFile": "./node_modules/form-data/License"
+  },
+  "fs-extra@10.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/fs-extra",
+    "licenseFile": "./node_modules/fs-extra/LICENSE"
+  },
+  "fs-extra@11.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/unzipper/node_modules/fs-extra",
+    "licenseFile": "./node_modules/unzipper/node_modules/fs-extra/LICENSE"
+  },
+  "fs-extra@11.4.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/@electron/universal/node_modules/fs-extra",
+    "licenseFile": "./node_modules/@electron/universal/node_modules/fs-extra/LICENSE"
+  },
+  "fs-extra@7.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/electron-winstaller/node_modules/fs-extra",
+    "licenseFile": "./node_modules/electron-winstaller/node_modules/fs-extra/LICENSE"
+  },
+  "fs-extra@8.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/app-builder-lib/node_modules/@electron/get/node_modules/fs-extra",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/@electron/get/node_modules/fs-extra/LICENSE"
+  },
+  "fs-extra@9.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-fs-extra",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/@electron/fuses/node_modules/fs-extra",
+    "licenseFile": "./node_modules/@electron/fuses/node_modules/fs-extra/LICENSE"
+  },
+  "fs.realpath@1.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/fs.realpath",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/fs.realpath",
+    "licenseFile": "./node_modules/fs.realpath/LICENSE"
+  },
+  "function-bind@1.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Raynos/function-bind",
+    "publisher": "Raynos",
+    "email": "raynos2@gmail.com",
+    "path": "./node_modules/function-bind",
+    "licenseFile": "./node_modules/function-bind/LICENSE"
+  },
+  "get-caller-file@2.0.5": {
+    "licenses": "ISC",
+    "repository": "https://github.com/stefanpenner/get-caller-file",
+    "publisher": "Stefan Penner",
+    "path": "./node_modules/get-caller-file",
+    "licenseFile": "./node_modules/get-caller-file/LICENSE.md"
+  },
+  "get-intrinsic@1.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/get-intrinsic",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/get-intrinsic",
+    "licenseFile": "./node_modules/get-intrinsic/LICENSE"
+  },
+  "get-proto@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/get-proto",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/get-proto",
+    "licenseFile": "./node_modules/get-proto/LICENSE"
+  },
+  "get-stream@5.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/get-stream",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/get-stream",
+    "licenseFile": "./node_modules/get-stream/license"
+  },
+  "glob@7.2.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-glob",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/glob",
+    "licenseFile": "./node_modules/glob/LICENSE"
+  },
+  "global-agent@3.0.0": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/gajus/global-agent",
+    "publisher": "Gajus Kuizinas",
+    "email": "gajus@gajus.com",
+    "url": "http://gajus.com",
+    "path": "./node_modules/global-agent",
+    "licenseFile": "./node_modules/global-agent/LICENSE"
+  },
+  "globalthis@1.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/System.global",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/globalthis",
+    "licenseFile": "./node_modules/globalthis/LICENSE"
+  },
+  "gopd@1.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/gopd",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/gopd",
+    "licenseFile": "./node_modules/gopd/LICENSE"
+  },
+  "got@11.8.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/got",
+    "path": "./node_modules/got",
+    "licenseFile": "./node_modules/got/license"
+  },
+  "graceful-fs@4.2.11": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-graceful-fs",
+    "path": "./node_modules/graceful-fs",
+    "licenseFile": "./node_modules/graceful-fs/LICENSE"
+  },
+  "has-flag@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/has-flag",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/has-flag",
+    "licenseFile": "./node_modules/has-flag/license"
+  },
+  "has-property-descriptors@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/has-property-descriptors",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/has-property-descriptors",
+    "licenseFile": "./node_modules/has-property-descriptors/LICENSE"
+  },
+  "has-symbols@1.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/has-symbols",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "url": "http://ljharb.codes",
+    "path": "./node_modules/has-symbols",
+    "licenseFile": "./node_modules/has-symbols/LICENSE"
+  },
+  "has-tostringtag@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/has-tostringtag",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "url": "http://ljharb.codes",
+    "path": "./node_modules/has-tostringtag",
+    "licenseFile": "./node_modules/has-tostringtag/LICENSE"
+  },
+  "hasown@2.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inspect-js/hasOwn",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/hasown",
+    "licenseFile": "./node_modules/hasown/LICENSE"
+  },
+  "hosted-git-info@4.1.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/hosted-git-info",
+    "publisher": "Rebecca Turner",
+    "email": "me@re-becca.org",
+    "url": "http://re-becca.org",
+    "path": "./node_modules/hosted-git-info",
+    "licenseFile": "./node_modules/hosted-git-info/LICENSE"
+  },
+  "html-encoding-sniffer@7.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/html-encoding-sniffer",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "./node_modules/html-encoding-sniffer",
+    "licenseFile": "./node_modules/html-encoding-sniffer/LICENSE.txt"
+  },
+  "http-cache-semantics@4.3.0": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/kornelski/http-cache-semantics",
+    "publisher": "Kornel Lesiński",
+    "email": "kornel@geekhood.net",
+    "url": "https://kornel.ski/",
+    "path": "./node_modules/http-cache-semantics",
+    "licenseFile": "./node_modules/http-cache-semantics/LICENSE"
+  },
+  "http-proxy-agent@7.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "./node_modules/http-proxy-agent",
+    "licenseFile": "./node_modules/http-proxy-agent/LICENSE"
+  },
+  "http2-wrapper@1.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/szmarczak/http2-wrapper",
+    "publisher": "Szymon Marczak",
+    "path": "./node_modules/http2-wrapper",
+    "licenseFile": "./node_modules/http2-wrapper/LICENSE"
+  },
+  "https-proxy-agent@7.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/proxy-agents",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "./node_modules/https-proxy-agent",
+    "licenseFile": "./node_modules/https-proxy-agent/LICENSE"
+  },
+  "inflight@1.0.6": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/inflight",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/inflight",
+    "licenseFile": "./node_modules/inflight/LICENSE"
+  },
+  "inherits@2.0.4": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/inherits",
+    "path": "./node_modules/inherits",
+    "licenseFile": "./node_modules/inherits/LICENSE"
+  },
+  "is-alphabetical@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wooorm/is-alphabetical",
+    "publisher": "Titus Wormer",
+    "email": "tituswormer@gmail.com",
+    "url": "https://wooorm.com",
+    "path": "./node_modules/is-alphabetical",
+    "licenseFile": "./node_modules/is-alphabetical/license"
+  },
+  "is-alphanumerical@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wooorm/is-alphanumerical",
+    "publisher": "Titus Wormer",
+    "email": "tituswormer@gmail.com",
+    "url": "https://wooorm.com",
+    "path": "./node_modules/is-alphanumerical",
+    "licenseFile": "./node_modules/is-alphanumerical/license"
+  },
+  "is-decimal@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/wooorm/is-decimal",
+    "publisher": "Titus Wormer",
+    "email": "tituswormer@gmail.com",
+    "url": "https://wooorm.com",
+    "path": "./node_modules/is-decimal",
+    "licenseFile": "./node_modules/is-decimal/license"
+  },
+  "is-fullwidth-code-point@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/is-fullwidth-code-point",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/is-fullwidth-code-point",
+    "licenseFile": "./node_modules/is-fullwidth-code-point/license"
+  },
+  "is-potential-custom-element-name@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/is-potential-custom-element-name",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "./node_modules/is-potential-custom-element-name",
+    "licenseFile": "./node_modules/is-potential-custom-element-name/LICENSE-MIT.txt"
+  },
+  "isarray@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/juliangruber/isarray",
+    "publisher": "Julian Gruber",
+    "email": "mail@juliangruber.com",
+    "url": "http://juliangruber.com",
+    "path": "./node_modules/isarray",
+    "licenseFile": "./node_modules/isarray/README.md"
+  },
+  "isbinaryfile@4.0.10": {
+    "licenses": "MIT",
+    "repository": "https://github.com/gjtorikian/isBinaryFile",
+    "path": "./node_modules/@electron/osx-sign/node_modules/isbinaryfile",
+    "licenseFile": "./node_modules/@electron/osx-sign/node_modules/isbinaryfile/LICENSE.txt"
+  },
+  "isbinaryfile@5.0.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/gjtorikian/isBinaryFile",
+    "path": "./node_modules/isbinaryfile",
+    "licenseFile": "./node_modules/isbinaryfile/LICENSE.txt"
+  },
+  "isexe@2.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/isexe",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/cross-spawn/node_modules/isexe",
+    "licenseFile": "./node_modules/cross-spawn/node_modules/isexe/LICENSE"
+  },
+  "isexe@3.1.5": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/isexe",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/isexe",
+    "licenseFile": "./node_modules/isexe/LICENSE.md"
+  },
+  "isexe@4.0.0": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/isexe",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/node-gyp/node_modules/isexe",
+    "licenseFile": "./node_modules/node-gyp/node_modules/isexe/LICENSE.md"
+  },
+  "jake@10.9.4": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/jakejs/jake",
+    "publisher": "Matthew Eernisse",
+    "email": "mde@fleegix.org",
+    "url": "http://fleegix.org",
+    "path": "./node_modules/jake",
+    "licenseFile": "./node_modules/jake/README.md"
+  },
+  "jiti@2.7.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/unjs/jiti",
+    "path": "./node_modules/jiti",
+    "licenseFile": "./node_modules/jiti/LICENSE"
+  },
+  "js-yaml@4.3.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodeca/js-yaml",
+    "publisher": "Vladimir Zapparov",
+    "email": "dervus.grim@gmail.com",
+    "path": "./node_modules/js-yaml",
+    "licenseFile": "./node_modules/js-yaml/LICENSE"
+  },
+  "jsdom@31.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/jsdom",
+    "path": "./node_modules/jsdom",
+    "licenseFile": "./node_modules/jsdom/LICENSE.txt"
+  },
+  "json-buffer@3.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/dominictarr/json-buffer",
+    "publisher": "Dominic Tarr",
+    "email": "dominic.tarr@gmail.com",
+    "url": "http://dominictarr.com",
+    "path": "./node_modules/json-buffer",
+    "licenseFile": "./node_modules/json-buffer/LICENSE"
+  },
+  "json-schema-traverse@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/epoberezkin/json-schema-traverse",
+    "publisher": "Evgeny Poberezkin",
+    "path": "./node_modules/json-schema-traverse",
+    "licenseFile": "./node_modules/json-schema-traverse/LICENSE"
+  },
+  "json-stringify-safe@5.0.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/json-stringify-safe",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/json-stringify-safe",
+    "licenseFile": "./node_modules/json-stringify-safe/LICENSE"
+  },
+  "json5@2.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/json5/json5",
+    "publisher": "Aseem Kishore",
+    "email": "aseem.kishore@gmail.com",
+    "path": "./node_modules/json5",
+    "licenseFile": "./node_modules/json5/LICENSE.md"
+  },
+  "jsonfile@4.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-jsonfile",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/app-builder-lib/node_modules/jsonfile",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/jsonfile/LICENSE"
+  },
+  "jsonfile@6.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jprichardson/node-jsonfile",
+    "publisher": "JP Richardson",
+    "email": "jprichardson@gmail.com",
+    "path": "./node_modules/jsonfile",
+    "licenseFile": "./node_modules/jsonfile/LICENSE"
+  },
+  "keyv@4.5.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jaredwray/keyv",
+    "publisher": "Jared Wray",
+    "email": "me@jaredwray.com",
+    "url": "http://jaredwray.com",
+    "path": "./node_modules/keyv",
+    "licenseFile": "./node_modules/keyv/README.md"
+  },
+  "lazy-val@1.0.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/develar/lazy-val",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/lazy-val",
+    "licenseFile": "./node_modules/lazy-val/readme.md"
+  },
+  "lightningcss-linux-x64-gnu@1.33.0": {
+    "licenses": "MPL-2.0",
+    "repository": "https://github.com/parcel-bundler/lightningcss",
+    "path": "./node_modules/lightningcss-linux-x64-gnu",
+    "licenseFile": "./node_modules/lightningcss-linux-x64-gnu/LICENSE"
+  },
+  "lightningcss@1.33.0": {
+    "licenses": "MPL-2.0",
+    "repository": "https://github.com/parcel-bundler/lightningcss",
+    "path": "./node_modules/lightningcss",
+    "licenseFile": "./node_modules/lightningcss/LICENSE"
+  },
+  "lodash@4.18.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lodash/lodash",
+    "publisher": "John-David Dalton",
+    "email": "john.david.dalton@gmail.com",
+    "path": "./node_modules/lodash",
+    "licenseFile": "./node_modules/lodash/LICENSE"
+  },
+  "lowercase-keys@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/lowercase-keys",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/lowercase-keys",
+    "licenseFile": "./node_modules/lowercase-keys/license"
+  },
+  "lru-cache@11.5.3": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/node-lru-cache",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "./node_modules/jsdom/node_modules/lru-cache",
+    "licenseFile": "./node_modules/jsdom/node_modules/lru-cache/LICENSE.md"
+  },
+  "lru-cache@6.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-lru-cache",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "path": "./node_modules/lru-cache",
+    "licenseFile": "./node_modules/lru-cache/LICENSE"
+  },
+  "magic-string@1.4.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/Rich-Harris/magic-string",
+    "publisher": "Rich Harris",
+    "path": "./node_modules/magic-string",
+    "licenseFile": "./node_modules/magic-string/LICENSE"
+  },
+  "matcher@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/matcher",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/matcher",
+    "licenseFile": "./node_modules/matcher/license"
+  },
+  "math-intrinsics@1.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/es-shims/math-intrinsics",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "path": "./node_modules/math-intrinsics",
+    "licenseFile": "./node_modules/math-intrinsics/LICENSE"
+  },
+  "mime-db@1.52.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/mime-db",
+    "path": "./node_modules/mime-db",
+    "licenseFile": "./node_modules/mime-db/LICENSE"
+  },
+  "mime-types@2.1.35": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jshttp/mime-types",
+    "path": "./node_modules/mime-types",
+    "licenseFile": "./node_modules/mime-types/LICENSE"
+  },
+  "mime@2.6.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/broofa/mime",
+    "publisher": "Robert Kieffer",
+    "email": "robert@broofa.com",
+    "url": "http://github.com/broofa",
+    "path": "./node_modules/mime",
+    "licenseFile": "./node_modules/mime/LICENSE"
+  },
+  "mimic-response@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/mimic-response",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/mimic-response",
+    "licenseFile": "./node_modules/mimic-response/license"
+  },
+  "mimic-response@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/mimic-response",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/decompress-response/node_modules/mimic-response",
+    "licenseFile": "./node_modules/decompress-response/node_modules/mimic-response/license"
+  },
+  "minimatch@10.2.6": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/minimatch",
+    "licenseFile": "./node_modules/minimatch/LICENSE.md"
+  },
+  "minimatch@3.1.5": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/glob/node_modules/minimatch",
+    "licenseFile": "./node_modules/glob/node_modules/minimatch/LICENSE"
+  },
+  "minimatch@5.1.9": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/filelist/node_modules/minimatch",
+    "licenseFile": "./node_modules/filelist/node_modules/minimatch/LICENSE"
+  },
+  "minimatch@9.0.9": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/minimatch",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/@electron/universal/node_modules/minimatch",
+    "licenseFile": "./node_modules/@electron/universal/node_modules/minimatch/LICENSE"
+  },
+  "minimist@1.2.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/minimistjs/minimist",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "./node_modules/minimist",
+    "licenseFile": "./node_modules/minimist/LICENSE"
+  },
+  "minipass@7.1.3": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/minipass",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/minipass",
+    "licenseFile": "./node_modules/minipass/LICENSE.md"
+  },
+  "minizlib@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/isaacs/minizlib",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/minizlib",
+    "licenseFile": "./node_modules/minizlib/LICENSE"
+  },
+  "mkdirp@0.5.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/substack/node-mkdirp",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "./node_modules/mkdirp",
+    "licenseFile": "./node_modules/mkdirp/LICENSE"
+  },
+  "ms@2.1.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vercel/ms",
+    "path": "./node_modules/ms",
+    "licenseFile": "./node_modules/ms/license.md"
+  },
+  "nanoid@3.3.20": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ai/nanoid",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.ru",
+    "path": "./node_modules/nanoid",
+    "licenseFile": "./node_modules/nanoid/LICENSE"
+  },
+  "node-abi@4.40.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/electron/node-abi",
+    "publisher": "Lukas Geiger",
+    "path": "./node_modules/node-abi",
+    "licenseFile": "./node_modules/node-abi/LICENSE"
+  },
+  "node-api-version@0.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/timfish/node-api-version",
+    "publisher": "Tim Fish",
+    "email": "tim@timfish.uk",
+    "path": "./node_modules/node-api-version",
+    "licenseFile": "./node_modules/node-api-version/README.md"
+  },
+  "node-gyp@12.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/node-gyp",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://tootallnate.net",
+    "path": "./node_modules/node-gyp",
+    "licenseFile": "./node_modules/node-gyp/LICENSE"
+  },
+  "node-int64@0.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/broofa/node-int64",
+    "publisher": "Robert Kieffer",
+    "email": "robert@broofa.com",
+    "path": "./node_modules/node-int64",
+    "licenseFile": "./node_modules/node-int64/LICENSE"
+  },
+  "nopt@9.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/nopt",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/nopt",
+    "licenseFile": "./node_modules/nopt/LICENSE"
+  },
+  "normalize-url@6.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/normalize-url",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/normalize-url",
+    "licenseFile": "./node_modules/normalize-url/license"
+  },
+  "object-keys@1.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ljharb/object-keys",
+    "publisher": "Jordan Harband",
+    "email": "ljharb@gmail.com",
+    "url": "http://ljharb.codes",
+    "path": "./node_modules/object-keys",
+    "licenseFile": "./node_modules/object-keys/LICENSE"
+  },
+  "obug@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sxzz/obug",
+    "publisher": "Kevin Deng",
+    "email": "sxzz@sxzz.moe",
+    "path": "./node_modules/obug",
+    "licenseFile": "./node_modules/obug/LICENSE"
+  },
+  "once@1.4.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/once",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/once",
+    "licenseFile": "./node_modules/once/LICENSE"
+  },
+  "p-cancelable@2.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/p-cancelable",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/p-cancelable",
+    "licenseFile": "./node_modules/p-cancelable/license"
+  },
+  "p-limit@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/p-limit",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/p-limit",
+    "licenseFile": "./node_modules/p-limit/license"
+  },
+  "parse5-parser-stream@8.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inikulin/parse5",
+    "publisher": "Ivan Nikulin",
+    "email": "ifaaan@gmail.com",
+    "url": "https://github.com/inikulin",
+    "path": "./node_modules/parse5-parser-stream",
+    "licenseFile": "./node_modules/parse5-parser-stream/LICENSE"
+  },
+  "parse5@8.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/inikulin/parse5",
+    "publisher": "Ivan Nikulin",
+    "email": "ifaaan@gmail.com",
+    "url": "https://github.com/inikulin",
+    "path": "./node_modules/parse5",
+    "licenseFile": "./node_modules/parse5/LICENSE"
+  },
+  "path-is-absolute@1.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/path-is-absolute",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/path-is-absolute",
+    "licenseFile": "./node_modules/path-is-absolute/license"
+  },
+  "path-key@3.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/path-key",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/path-key",
+    "licenseFile": "./node_modules/path-key/license"
+  },
+  "pe-library@0.4.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jet2jet/pe-library-js",
+    "publisher": "jet",
+    "path": "./node_modules/pe-library",
+    "licenseFile": "./node_modules/pe-library/LICENSE"
+  },
+  "picocolors@1.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/alexeyraspopov/picocolors",
+    "publisher": "Alexey Raspopov",
+    "path": "./node_modules/picocolors",
+    "licenseFile": "./node_modules/picocolors/LICENSE"
+  },
+  "picomatch@4.0.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/micromatch/picomatch",
+    "publisher": "Jon Schlinkert",
+    "url": "https://github.com/jonschlinkert",
+    "path": "./node_modules/picomatch",
+    "licenseFile": "./node_modules/picomatch/LICENSE"
+  },
+  "pkijs@3.4.3": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/PeculiarVentures/PKI.js",
+    "publisher": "Yury Strozhevsky",
+    "email": "yury@strozhevsky.com",
+    "path": "./node_modules/pkijs",
+    "licenseFile": "./node_modules/pkijs/LICENSE"
+  },
+  "plist@3.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/node-plist",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "path": "./node_modules/plist",
+    "licenseFile": "./node_modules/plist/LICENSE"
+  },
+  "postcss@8.5.32": {
+    "licenses": "MIT",
+    "repository": "https://github.com/postcss/postcss",
+    "publisher": "Andrey Sitnik",
+    "email": "andrey@sitnik.es",
+    "path": "./node_modules/postcss",
+    "licenseFile": "./node_modules/postcss/LICENSE"
+  },
+  "postject@1.0.0-alpha.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/postject",
+    "path": "./node_modules/postject",
+    "licenseFile": "./node_modules/postject/LICENSE"
+  },
+  "proc-log@6.1.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/proc-log",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/proc-log",
+    "licenseFile": "./node_modules/proc-log/LICENSE"
+  },
+  "process-nextick-args@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/calvinmetcalf/process-nextick-args",
+    "path": "./node_modules/process-nextick-args",
+    "licenseFile": "./node_modules/process-nextick-args/license.md"
+  },
+  "progress@2.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/visionmedia/node-progress",
+    "publisher": "TJ Holowaychuk",
+    "email": "tj@vision-media.ca",
+    "path": "./node_modules/progress",
+    "licenseFile": "./node_modules/progress/LICENSE"
+  },
+  "promise-retry@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/IndigoUnited/node-promise-retry",
+    "publisher": "IndigoUnited",
+    "email": "hello@indigounited.com",
+    "url": "http://indigounited.com",
+    "path": "./node_modules/promise-retry",
+    "licenseFile": "./node_modules/promise-retry/LICENSE"
+  },
+  "proper-lockfile@4.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/moxystudio/node-proper-lockfile",
+    "publisher": "André Cruz",
+    "email": "andre@moxy.studio",
+    "path": "./node_modules/proper-lockfile",
+    "licenseFile": "./node_modules/proper-lockfile/LICENSE"
+  },
+  "pump@3.0.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mafintosh/pump",
+    "publisher": "Mathias Buus Madsen",
+    "email": "mathiasbuus@gmail.com",
+    "path": "./node_modules/pump",
+    "licenseFile": "./node_modules/pump/LICENSE"
+  },
+  "punycode@2.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mathiasbynens/punycode.js",
+    "publisher": "Mathias Bynens",
+    "url": "https://mathiasbynens.be/",
+    "path": "./node_modules/punycode",
+    "licenseFile": "./node_modules/punycode/LICENSE-MIT.txt"
+  },
+  "pvtsutils@1.3.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/pvtsutils",
+    "publisher": "PeculiarVentures",
+    "path": "./node_modules/pvtsutils",
+    "licenseFile": "./node_modules/pvtsutils/LICENSE"
+  },
+  "pvutils@1.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/pvutils",
+    "publisher": "Yury Strozhevsky",
+    "email": "yury@strozhevsky.com",
+    "path": "./node_modules/pvutils",
+    "licenseFile": "./node_modules/pvutils/LICENSE"
+  },
+  "quick-lru@5.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/quick-lru",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/quick-lru",
+    "licenseFile": "./node_modules/quick-lru/license"
+  },
+  "read-binary-file-arch@1.0.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/samuelmaddock/read-binary-file-arch",
+    "publisher": "Samuel Maddock",
+    "path": "./node_modules/read-binary-file-arch",
+    "licenseFile": "./node_modules/read-binary-file-arch/README.md"
+  },
+  "readable-stream@2.3.8": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/readable-stream",
+    "path": "./node_modules/readable-stream",
+    "licenseFile": "./node_modules/readable-stream/LICENSE"
+  },
+  "require-directory@2.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/troygoode/node-require-directory",
+    "publisher": "Troy Goode",
+    "email": "troygoode@gmail.com",
+    "url": "http://github.com/troygoode/",
+    "path": "./node_modules/require-directory",
+    "licenseFile": "./node_modules/require-directory/LICENSE"
+  },
+  "require-from-string@2.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/floatdrop/require-from-string",
+    "publisher": "Vsevolod Strukchinsky",
+    "email": "floatdrop@gmail.com",
+    "url": "github.com/floatdrop",
+    "path": "./node_modules/require-from-string",
+    "licenseFile": "./node_modules/require-from-string/license"
+  },
+  "resedit@1.7.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jet2jet/resedit-js",
+    "publisher": "jet",
+    "path": "./node_modules/resedit",
+    "licenseFile": "./node_modules/resedit/LICENSE"
+  },
+  "resolve-alpn@1.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/szmarczak/resolve-alpn",
+    "publisher": "Szymon Marczak",
+    "path": "./node_modules/resolve-alpn",
+    "licenseFile": "./node_modules/resolve-alpn/LICENSE"
+  },
+  "responselike@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/responselike",
+    "publisher": "lukechilds",
+    "path": "./node_modules/responselike",
+    "licenseFile": "./node_modules/responselike/LICENSE"
+  },
+  "retry@0.12.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tim-kos/node-retry",
+    "publisher": "Tim Koschützki",
+    "email": "tim@debuggable.com",
+    "url": "http://debuggable.com/",
+    "path": "./node_modules/retry",
+    "licenseFile": "./node_modules/retry/License"
+  },
+  "rimraf@2.6.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/rimraf",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/rimraf",
+    "licenseFile": "./node_modules/rimraf/LICENSE"
+  },
+  "roarr@2.15.4": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/gajus/roarr",
+    "publisher": "Gajus Kuizinas",
+    "email": "gajus@gajus.com",
+    "url": "http://gajus.com",
+    "path": "./node_modules/roarr",
+    "licenseFile": "./node_modules/roarr/LICENSE"
+  },
+  "rolldown@1.2.16": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rolldown/rolldown",
+    "path": "./node_modules/rolldown",
+    "licenseFile": "./node_modules/rolldown/LICENSE"
+  },
+  "safe-buffer@5.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/feross/safe-buffer",
+    "publisher": "Feross Aboukhadijeh",
+    "email": "feross@feross.org",
+    "url": "http://feross.org",
+    "path": "./node_modules/safe-buffer",
+    "licenseFile": "./node_modules/safe-buffer/LICENSE"
+  },
+  "sanitize-filename@1.6.4": {
+    "licenses": "WTFPL OR ISC",
+    "repository": "https://github.com/parshap/node-sanitize-filename",
+    "publisher": "Parsha Pourkhomami",
+    "path": "./node_modules/sanitize-filename",
+    "licenseFile": "./node_modules/sanitize-filename/LICENSE.md"
+  },
+  "sax@1.6.1": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/sax-js",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/sax",
+    "licenseFile": "./node_modules/sax/LICENSE.md"
+  },
+  "saxes@6.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/lddubeau/saxes",
+    "publisher": "Louis-Dominique Dubeau",
+    "email": "ldd@lddubeau.com",
+    "path": "./node_modules/saxes",
+    "licenseFile": "./node_modules/saxes/README.md"
+  },
+  "semver-compare@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/substack/semver-compare",
+    "publisher": "James Halliday",
+    "email": "mail@substack.net",
+    "url": "http://substack.net",
+    "path": "./node_modules/semver-compare",
+    "licenseFile": "./node_modules/semver-compare/LICENSE"
+  },
+  "semver@5.7.3": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/tiny-async-pool/node_modules/semver",
+    "licenseFile": "./node_modules/tiny-async-pool/node_modules/semver/LICENSE"
+  },
+  "semver@6.3.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/app-builder-lib/node_modules/@electron/get/node_modules/semver",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/@electron/get/node_modules/semver/LICENSE"
+  },
+  "semver@7.7.4": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/app-builder-lib/node_modules/semver",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/semver/LICENSE"
+  },
+  "semver@7.8.6": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-semver",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/semver",
+    "licenseFile": "./node_modules/semver/LICENSE"
+  },
+  "serialize-error@7.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/serialize-error",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/serialize-error",
+    "licenseFile": "./node_modules/serialize-error/license"
+  },
+  "shebang-command@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/kevva/shebang-command",
+    "publisher": "Kevin Mårtensson",
+    "email": "kevinmartensson@gmail.com",
+    "url": "github.com/kevva",
+    "path": "./node_modules/shebang-command",
+    "licenseFile": "./node_modules/shebang-command/license"
+  },
+  "shebang-regex@3.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/shebang-regex",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/shebang-regex",
+    "licenseFile": "./node_modules/shebang-regex/license"
+  },
+  "signal-exit@3.0.7": {
+    "licenses": "ISC",
+    "repository": "https://github.com/tapjs/signal-exit",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "./node_modules/signal-exit",
+    "licenseFile": "./node_modules/signal-exit/LICENSE.txt"
+  },
+  "simple-update-notifier@2.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/alexbrazier/simple-update-notifier",
+    "publisher": "alexbrazier",
+    "path": "./node_modules/simple-update-notifier",
+    "licenseFile": "./node_modules/simple-update-notifier/LICENSE"
+  },
+  "source-map-js@1.2.2": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/7rulnik/source-map-js",
+    "publisher": "Valentin 7rulnik Semirulnik",
+    "email": "v7rulnik@gmail.com",
+    "path": "./node_modules/source-map-js",
+    "licenseFile": "./node_modules/source-map-js/LICENSE"
+  },
+  "source-map-support@0.5.21": {
+    "licenses": "MIT",
+    "repository": "https://github.com/evanw/node-source-map-support",
+    "path": "./node_modules/source-map-support",
+    "licenseFile": "./node_modules/source-map-support/LICENSE.md"
+  },
+  "source-map@0.6.1": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/mozilla/source-map",
+    "publisher": "Nick Fitzgerald",
+    "email": "nfitzgerald@mozilla.com",
+    "path": "./node_modules/source-map",
+    "licenseFile": "./node_modules/source-map/LICENSE"
+  },
+  "sprintf-js@1.1.3": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/alexei/sprintf.js",
+    "publisher": "Alexandru Mărășteanu",
+    "email": "hello@alexei.ro",
+    "path": "./node_modules/sprintf-js",
+    "licenseFile": "./node_modules/sprintf-js/LICENSE"
+  },
+  "stat-mode@1.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/stat-mode",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "./node_modules/stat-mode",
+    "licenseFile": "./node_modules/stat-mode/LICENSE"
+  },
+  "std-env@4.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/unjs/std-env",
+    "path": "./node_modules/std-env",
+    "licenseFile": "./node_modules/std-env/LICENCE"
+  },
+  "string-width@4.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/string-width",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/string-width",
+    "licenseFile": "./node_modules/string-width/license"
+  },
+  "string_decoder@1.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/string_decoder",
+    "path": "./node_modules/string_decoder",
+    "licenseFile": "./node_modules/string_decoder/LICENSE"
+  },
+  "strip-ansi@6.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/strip-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/strip-ansi",
+    "licenseFile": "./node_modules/strip-ansi/license"
+  },
+  "sumchecker@3.0.1": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/malept/sumchecker",
+    "publisher": "Mark Lee",
+    "path": "./node_modules/sumchecker",
+    "licenseFile": "./node_modules/sumchecker/LICENSE"
+  },
+  "supports-color@7.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/supports-color",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "sindresorhus.com",
+    "path": "./node_modules/supports-color",
+    "licenseFile": "./node_modules/supports-color/license"
+  },
+  "tar@7.5.22": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/node-tar",
+    "publisher": "Isaac Z. Schlueter",
+    "path": "./node_modules/tar",
+    "licenseFile": "./node_modules/tar/LICENSE.md"
+  },
+  "temp-file@3.4.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/develar/temp-file",
+    "publisher": "Vladimir Krivosheev",
+    "path": "./node_modules/temp-file",
+    "licenseFile": "./node_modules/temp-file/readme.md"
+  },
+  "temp@0.9.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/bruce/node-temp",
+    "publisher": "Bruce Williams",
+    "email": "brwcodes@gmail.com",
+    "path": "./node_modules/temp",
+    "licenseFile": "./node_modules/temp/LICENSE"
+  },
+  "tiny-async-pool@1.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/rxaviers/async-pool",
+    "publisher": "Rafael Xavier de Souza",
+    "path": "./node_modules/tiny-async-pool",
+    "licenseFile": "./node_modules/tiny-async-pool/LICENSE-MIT"
+  },
+  "tinybench@6.2.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinybench",
+    "path": "./node_modules/tinybench",
+    "licenseFile": "./node_modules/tinybench/LICENSE"
+  },
+  "tinyexec@1.3.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/tinylibs/tinyexec",
+    "publisher": "James Garbutt",
+    "url": "https://github.com/43081j",
+    "path": "./node_modules/tinyexec",
+    "licenseFile": "./node_modules/tinyexec/LICENSE"
+  },
+  "tinyglobby@0.2.17": {
+    "licenses": "MIT",
+    "repository": "https://github.com/SuperchupuDev/tinyglobby",
+    "publisher": "Superchupu",
+    "path": "./node_modules/tinyglobby",
+    "licenseFile": "./node_modules/tinyglobby/LICENSE"
+  },
+  "tldts-core@7.4.20": {
+    "licenses": "MIT",
+    "repository": "https://github.com/remusao/tldts",
+    "publisher": "Rémi Berson",
+    "path": "./node_modules/tldts-core",
+    "licenseFile": "./node_modules/tldts-core/LICENSE"
+  },
+  "tldts@7.4.19": {
+    "licenses": "MIT",
+    "repository": "https://github.com/remusao/tldts",
+    "publisher": "Rémi Berson",
+    "path": "./node_modules/tldts",
+    "licenseFile": "./node_modules/tldts/LICENSE"
+  },
+  "tmp-promise@3.0.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/benjamingr/tmp-promise",
+    "publisher": "Benjamin Gruenbaum and Collaborators.",
+    "path": "./node_modules/tmp-promise",
+    "licenseFile": "./node_modules/tmp-promise/README.md"
+  },
+  "tmp@0.2.7": {
+    "licenses": "MIT",
+    "repository": "https://github.com/raszi/node-tmp",
+    "publisher": "KARASZI István",
+    "email": "github@spam.raszi.hu",
+    "path": "./node_modules/tmp",
+    "licenseFile": "./node_modules/tmp/LICENSE"
+  },
+  "tough-cookie@6.1.0": {
+    "licenses": "BSD-3-Clause",
+    "repository": "https://github.com/salesforce/tough-cookie",
+    "publisher": "Jeremy Stashewsky",
+    "email": "jstash@gmail.com",
+    "path": "./node_modules/tough-cookie",
+    "licenseFile": "./node_modules/tough-cookie/LICENSE"
+  },
+  "tr46@7.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/tr46",
+    "publisher": "Sebastian Mayr",
+    "email": "npm@smayr.name",
+    "path": "./node_modules/tr46",
+    "licenseFile": "./node_modules/tr46/LICENSE.md"
+  },
+  "truncate-utf8-bytes@1.0.2": {
+    "licenses": "WTFPL",
+    "repository": "https://github.com/parshap/truncate-utf8-bytes",
+    "publisher": "Carl Xiong",
+    "email": "xiongc05@gmail.com",
+    "path": "./node_modules/truncate-utf8-bytes",
+    "licenseFile": "./node_modules/truncate-utf8-bytes/README.md"
+  },
+  "tslib@2.9.1": {
+    "licenses": "0BSD",
+    "repository": "https://github.com/Microsoft/tslib",
+    "publisher": "Microsoft Corp.",
+    "path": "./node_modules/tslib",
+    "licenseFile": "./node_modules/tslib/LICENSE.txt"
+  },
+  "type-fest@0.13.1": {
+    "licenses": "(MIT OR CC0-1.0)",
+    "repository": "https://github.com/sindresorhus/type-fest",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/type-fest",
+    "licenseFile": "./node_modules/type-fest/license"
+  },
+  "typescript@7.0.2": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/microsoft/TypeScript",
+    "publisher": "Microsoft Corp.",
+    "path": "./node_modules/typescript",
+    "licenseFile": "./node_modules/typescript/LICENSE",
+    "noticeFile": "./node_modules/typescript/NOTICE.txt"
+  },
+  "undici-types@7.24.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici",
+    "path": "./node_modules/undici-types",
+    "licenseFile": "./node_modules/undici-types/LICENSE"
+  },
+  "undici@6.29.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici",
+    "path": "./node_modules/node-gyp/node_modules/undici",
+    "licenseFile": "./node_modules/node-gyp/node_modules/undici/LICENSE"
+  },
+  "undici@7.30.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici",
+    "path": "./node_modules/undici",
+    "licenseFile": "./node_modules/undici/LICENSE"
+  },
+  "undici@8.12.4": {
+    "licenses": "MIT",
+    "repository": "https://github.com/nodejs/undici",
+    "path": "./node_modules/jsdom/node_modules/undici",
+    "licenseFile": "./node_modules/jsdom/node_modules/undici/LICENSE"
+  },
+  "universalify@0.1.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/RyanZim/universalify",
+    "publisher": "Ryan Zimmerman",
+    "email": "opensrc@ryanzim.com",
+    "path": "./node_modules/app-builder-lib/node_modules/universalify",
+    "licenseFile": "./node_modules/app-builder-lib/node_modules/universalify/LICENSE"
+  },
+  "universalify@2.0.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/RyanZim/universalify",
+    "publisher": "Ryan Zimmerman",
+    "email": "opensrc@ryanzim.com",
+    "path": "./node_modules/universalify",
+    "licenseFile": "./node_modules/universalify/LICENSE"
+  },
+  "unzipper@0.12.5": {
+    "licenses": "MIT",
+    "repository": "https://github.com/ZJONSSON/node-unzipper",
+    "publisher": "Ziggy Jonsson",
+    "email": "ziggy.jonsson.nyc@gmail.com",
+    "path": "./node_modules/unzipper",
+    "licenseFile": "./node_modules/unzipper/LICENSE"
+  },
+  "utf8-byte-length@1.0.5": {
+    "licenses": "(WTFPL OR MIT)",
+    "repository": "https://github.com/parshap/utf8-byte-length",
+    "publisher": "Carl Xiong",
+    "email": "xiongc05@gmail.com",
+    "path": "./node_modules/utf8-byte-length",
+    "licenseFile": "./node_modules/utf8-byte-length/README.md"
+  },
+  "util-deprecate@1.0.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/TooTallNate/util-deprecate",
+    "publisher": "Nathan Rajlich",
+    "email": "nathan@tootallnate.net",
+    "url": "http://n8.io/",
+    "path": "./node_modules/util-deprecate",
+    "licenseFile": "./node_modules/util-deprecate/LICENSE"
+  },
+  "vite@8.3.6": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitejs/vite",
+    "publisher": "Evan You",
+    "path": "./node_modules/vite",
+    "licenseFile": "./node_modules/vite/LICENSE.md"
+  },
+  "vitest@5.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/vitest-dev/vitest",
+    "publisher": "Anthony Fu",
+    "email": "anthonyfu117@hotmail.com",
+    "path": "./node_modules/vitest",
+    "licenseFile": "./node_modules/vitest/LICENSE.md"
+  },
+  "w3c-xmlserializer@6.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/w3c-xmlserializer",
+    "path": "./node_modules/w3c-xmlserializer",
+    "licenseFile": "./node_modules/w3c-xmlserializer/LICENSE.md"
+  },
+  "webcrypto-core@1.9.2": {
+    "licenses": "MIT",
+    "repository": "https://github.com/PeculiarVentures/webcrypto-core",
+    "publisher": "PeculiarVentures",
+    "path": "./node_modules/webcrypto-core",
+    "licenseFile": "./node_modules/webcrypto-core/LICENSE"
+  },
+  "webidl-conversions@8.0.1": {
+    "licenses": "BSD-2-Clause",
+    "repository": "https://github.com/jsdom/webidl-conversions",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "./node_modules/webidl-conversions",
+    "licenseFile": "./node_modules/webidl-conversions/LICENSE.md"
+  },
+  "whatwg-mimetype@5.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/whatwg-mimetype",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "./node_modules/whatwg-mimetype",
+    "licenseFile": "./node_modules/whatwg-mimetype/LICENSE.txt"
+  },
+  "whatwg-url@17.3.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/jsdom/whatwg-url",
+    "publisher": "Sebastian Mayr",
+    "email": "github@smayr.name",
+    "path": "./node_modules/whatwg-url",
+    "licenseFile": "./node_modules/whatwg-url/LICENSE.txt"
+  },
+  "which@2.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/node-which",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me",
+    "path": "./node_modules/cross-spawn/node_modules/which",
+    "licenseFile": "./node_modules/cross-spawn/node_modules/which/LICENSE"
+  },
+  "which@5.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-which",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/which",
+    "licenseFile": "./node_modules/which/LICENSE"
+  },
+  "which@6.0.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/node-which",
+    "publisher": "GitHub Inc.",
+    "path": "./node_modules/node-gyp/node_modules/which",
+    "licenseFile": "./node_modules/node-gyp/node_modules/which/LICENSE"
+  },
+  "why-is-node-running@3.2.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/mafintosh/why-is-node-running",
+    "publisher": "Mathias Buus",
+    "url": "@mafintosh",
+    "path": "./node_modules/why-is-node-running",
+    "licenseFile": "./node_modules/why-is-node-running/LICENSE"
+  },
+  "wrap-ansi@7.0.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/chalk/wrap-ansi",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/wrap-ansi",
+    "licenseFile": "./node_modules/wrap-ansi/license"
+  },
+  "wrappy@1.0.2": {
+    "licenses": "ISC",
+    "repository": "https://github.com/npm/wrappy",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/wrappy",
+    "licenseFile": "./node_modules/wrappy/LICENSE"
+  },
+  "xml-name-validator@5.0.0": {
+    "licenses": "Apache-2.0",
+    "repository": "https://github.com/jsdom/xml-name-validator",
+    "publisher": "Domenic Denicola",
+    "email": "d@domenic.me",
+    "url": "https://domenic.me/",
+    "path": "./node_modules/xml-name-validator",
+    "licenseFile": "./node_modules/xml-name-validator/LICENSE.txt"
+  },
+  "xmlbuilder@15.1.1": {
+    "licenses": "MIT",
+    "repository": "https://github.com/oozcitak/xmlbuilder-js",
+    "publisher": "Ozgur Ozcitak",
+    "email": "oozcitak@gmail.com",
+    "path": "./node_modules/xmlbuilder",
+    "licenseFile": "./node_modules/xmlbuilder/LICENSE"
+  },
+  "xmlchars@2.2.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/lddubeau/xmlchars",
+    "publisher": "Louis-Dominique Dubeau",
+    "email": "ldd@lddubeau.com",
+    "path": "./node_modules/xmlchars",
+    "licenseFile": "./node_modules/xmlchars/LICENSE"
+  },
+  "y18n@5.0.8": {
+    "licenses": "ISC",
+    "repository": "https://github.com/yargs/y18n",
+    "publisher": "Ben Coe",
+    "email": "bencoe@gmail.com",
+    "path": "./node_modules/y18n",
+    "licenseFile": "./node_modules/y18n/LICENSE"
+  },
+  "yallist@4.0.0": {
+    "licenses": "ISC",
+    "repository": "https://github.com/isaacs/yallist",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/yallist",
+    "licenseFile": "./node_modules/yallist/LICENSE"
+  },
+  "yallist@5.0.0": {
+    "licenses": "BlueOak-1.0.0",
+    "repository": "https://github.com/isaacs/yallist",
+    "publisher": "Isaac Z. Schlueter",
+    "email": "i@izs.me",
+    "url": "http://blog.izs.me/",
+    "path": "./node_modules/tar/node_modules/yallist",
+    "licenseFile": "./node_modules/tar/node_modules/yallist/LICENSE.md"
+  },
+  "yargs-parser@21.1.1": {
+    "licenses": "ISC",
+    "repository": "https://github.com/yargs/yargs-parser",
+    "publisher": "Ben Coe",
+    "email": "ben@npmjs.com",
+    "path": "./node_modules/yargs-parser",
+    "licenseFile": "./node_modules/yargs-parser/LICENSE.txt"
+  },
+  "yargs@17.7.3": {
+    "licenses": "MIT",
+    "repository": "https://github.com/yargs/yargs",
+    "path": "./node_modules/yargs",
+    "licenseFile": "./node_modules/yargs/LICENSE"
+  },
+  "yocto-queue@0.1.0": {
+    "licenses": "MIT",
+    "repository": "https://github.com/sindresorhus/yocto-queue",
+    "publisher": "Sindre Sorhus",
+    "email": "sindresorhus@gmail.com",
+    "url": "https://sindresorhus.com",
+    "path": "./node_modules/yocto-queue",
+    "licenseFile": "./node_modules/yocto-queue/license"
+  }
+}

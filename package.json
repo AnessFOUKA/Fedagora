@@ -5,6 +5,7 @@
   "author": "Aness FOUKA",
   "type": "module",
   "main": "./src/main/index.js",
+  "license":"MIT",
   "scripts": {
     "test": "vitest run",
     "start": "npx tsc && electron .",

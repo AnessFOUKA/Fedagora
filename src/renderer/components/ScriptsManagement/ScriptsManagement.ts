@@ -1,6 +1,6 @@
 import StandardBox from "../Common/StandardBox.js";
 import StandardButton from "../Common/StandardButton.js";
-import DirectorySetter from "./DirectorySetter.js";
+import DirectorySetter from "./ScriptsDirectorySetter.js";
 import ScriptsList from "./ScriptsList.js";
 
 function ScriptsManagement(): HTMLDivElement{

@@ -1,6 +1,7 @@
 import StandardBox from "./components/Common/StandardBox.js";
 import DatabaseManagement from "./components/DatabaseManagement/DatabaseManagement.js";
 import InstanceStatus from "./components/InstanceStatus/InstanceStatus.js";
+import ScriptsManagement from "./components/ScriptsManagement/ScriptsManagement.js";
 import SettingsMenu from "./components/SettingsMenu/SettingsMenu.js";
 
 function App(): HTMLDivElement{
@@ -24,10 +25,7 @@ function App(): HTMLDivElement{
             settingBox.replaceChildren(DatabaseManagement());
         },
         "Scripts management":()=>{
-            console.log("aaa")
-            const elt=document.createElement("label");
-            elt.innerText="c"
-            settingBox.replaceChildren(elt);
+            settingBox.replaceChildren(ScriptsManagement());
         },
         "Frontend management":()=>{
             console.log("aaa")

@@ -16,9 +16,8 @@ Fedagora is built using the following technologies:
 - **Express.js** – Used to build the REST API.
 - **ws** – Used to implement the WebSocket API.
 - **PGlite** – Used for data persistence.
-- **Electron** – Used to provide a graphical management interface for server instances.
 
-## Build and Test Instructions
+## Starting Instructions
 
 ### Installation
 
@@ -34,14 +33,6 @@ Start the application locally:
 
 ```bash
 npm run start
-```
-
-### Build the application
-
-Generate an executable version of the application:
-
-```bash
-npm run build
 ```
 
 ## License

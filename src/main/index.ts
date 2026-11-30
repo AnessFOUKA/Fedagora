@@ -4,6 +4,7 @@ import cors from "cors"
 import { fileURLToPath } from "node:url"
 import { join, dirname } from "node:path"
 
+console.log("Fedagora-server start up");
 config();
 const serverAPI=express();
 const serverAPIPort=process.env.SERVER_API_PORT;

@@ -3,6 +3,12 @@ import StandardButton from "../Common/StandardButton.js";
 import DirectorySetter from "./ScriptsDirectorySetter.js";
 import ScriptsList from "./ScriptsList.js";
 
+declare global{
+    interface Window{
+        IpcAPI:{}
+    }
+}
+
 function ScriptsManagement(): HTMLDivElement{
     const scriptsManagement=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
     scriptsManagement.style.fontFamily="arial";
@@ -51,7 +57,9 @@ function ScriptsManagement(): HTMLDivElement{
         backgroundColor: "linear-gradient(135deg,rgba(191, 0, 255, 0.458),rgba(191, 0, 255, 0))",
         text: "update scripts",
         textColor: "rgb(249, 238, 255)"
-    },()=>{});
+    },()=>{
+        window
+    });
     updateScriptsButton.style.flexShrink="0";
 
     scriptsManagement.appendChild(scriptsDirectoryLabel);

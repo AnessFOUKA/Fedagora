@@ -1,24 +1,24 @@
-import { BrowserWindow, app, Menu } from "electron"
+import express from "express"
+import { config } from "dotenv"
+import cors from "cors"
+import { fileURLToPath } from "node:url"
+import { join, dirname } from "node:path"
 
-function createWindow(): void{
-    const win=new BrowserWindow({
-        width:960,
-        height:544,
-        webPreferences:{
-            preload:"./src/preload/preload.js"
-        }
-    });
+config();
+const serverAPI=express();
+const serverAPIPort=process.env.SERVER_API_PORT;
+serverAPI.use(express.json());
+serverAPI.use(cors());
+serverAPI.use("/serverFrontend",express.static(join(dirname(fileURLToPath(import.meta.url)),"../renderer")));
 
-    Menu.setApplicationMenu(null);
+serverAPI.listen(serverAPIPort,()=>{
+    console.log(`server api started at ${serverAPIPort}`);
+    console.log(`server frontend is served here : http://127.0.0.1:${serverAPIPort}/serverFrontend`);
+});
 
-    win.webContents.openDevTools();
+const publicAPI=express();
+const publicAPIPort=process.env.PUBLIC_API_PORT;
 
-    win.loadFile("./src/renderer/index.html");
-}
-
-async function startApplication(): Promise<void>{
-    await app.whenReady();
-    createWindow();
-}
-
-startApplication();
+publicAPI.listen(publicAPIPort,()=>{
+    console.log(`public api started at ${publicAPIPort}`);
+});

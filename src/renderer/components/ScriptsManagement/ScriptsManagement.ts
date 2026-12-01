@@ -58,7 +58,6 @@ function ScriptsManagement(): HTMLDivElement{
         text: "update scripts",
         textColor: "rgb(249, 238, 255)"
     },()=>{
-        window
     });
     updateScriptsButton.style.flexShrink="0";
 

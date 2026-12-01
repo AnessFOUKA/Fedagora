@@ -1,7 +1,7 @@
 import StandardBox from "../Common/StandardBox.js";
 import StartServerButton from "./ChangeServerStatusButton.js";
 
-function serverStatusTab(serverName: string, borderColor: string, backgroundColor: string, textColor: string, callback: ()=>void): HTMLDivElement{
+function serverStatusTab(serverName: string, borderColor: string, backgroundColor: string, textColor: string, callback: (...args: any)=>void): HTMLDivElement{
     const serverStatusTab=StandardBox("58vw","13vh",`2px solid ${borderColor}`,"10px",backgroundColor);
     serverStatusTab.style.flexShrink="0";
     serverStatusTab.style.paddingLeft="1vw";
@@ -38,13 +38,16 @@ function serverStatusTab(serverName: string, borderColor: string, backgroundColo
     const serverState=document.createElement("label");
     serverState.innerText="OFF";
     serverState.style.color="rgb(255, 183, 183)";
+
+    function toggleStatus(): void{
+        serverState.style.color=serverState.style.color=="rgb(255, 183, 183)"?"rgb(181, 255, 181)":"rgb(255, 183, 183)";
+        serverState.innerText=serverState.innerText=="ON"?"OFF":"ON";
+    }
     
     serverStatusTab.appendChild(serverNameElement);
     serverStatusTab.appendChild(serverState);
     serverStatusTab.appendChild(StartServerButton("change status",borderColor,textColor,()=>{
-        serverState.style.color=serverState.style.color=="rgb(255, 183, 183)"?"rgb(181, 255, 181)":"rgb(255, 183, 183)";
-        serverState.innerText=serverState.innerText=="ON"?"OFF":"ON";
-        callback();
+        callback(toggleStatus);
     }));
     return serverStatusTab;
 }

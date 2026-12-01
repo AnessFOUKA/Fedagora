@@ -1,5 +1,4 @@
 import StandardBox from "../Common/StandardBox.js";
-import LogsBox from "./LogsBox.js";
 import serverStatusTab from "./serverStatusTab.js";
 
 function InstanceStatus(): HTMLDivElement{
@@ -8,7 +7,10 @@ function InstanceStatus(): HTMLDivElement{
     instanceStatus.style.marginTop="14vh";
     instanceStatus.style.marginBottom="14vh";
     instanceStatus.style.gap="1vh";
-    instanceStatus.style.justifyContent="center";
+
+    const data={
+        togglePublicRestApiStatus:false
+    }
     
     function setDynamicDimensions(): void{
         if(window.innerWidth<960){
@@ -38,8 +40,10 @@ function InstanceStatus(): HTMLDivElement{
                 rgba(255, 170, 0, 0.169),
                 rgba(255, 170, 0, 0)
             )
-        `,"rgb(255, 239, 208)",()=>{
-        console.log("aa");
+        `,"rgb(255, 239, 208)",(toggleStatus: ()=>void)=>{
+        (async()=>{
+            toggleStatus();
+        })()
     }));
     instanceStatus.appendChild(serverStatusTab("REST API","rgb(116, 202, 255)",`
             linear-gradient(
@@ -47,10 +51,27 @@ function InstanceStatus(): HTMLDivElement{
                 rgba(0, 157, 255, 0.169),
                 rgba(0, 157, 255, 0)
             )
-        `,"rgb(209, 237, 255)",()=>{
-        console.log("bb");
+        `,"rgb(209, 237, 255)",(toggleStatus: ()=>void)=>{
+        (async()=>{
+            if(!data.togglePublicRestApiStatus){
+                const request=await fetch("http://127.0.0.1:8080/PublicRESTAPIStatus/startPublicAPI");
+                const response=await request.json();
+                console.log(response);
+                if(request.ok){
+                    toggleStatus();
+                    data.togglePublicRestApiStatus=true;
+                }
+            }else{
+                const request=await fetch("http://127.0.0.1:8080/PublicRESTAPIStatus/closePublicAPI");
+                const response=await request.json();
+                console.log(response);
+                if(request.ok){
+                    toggleStatus();
+                    data.togglePublicRestApiStatus=false;
+                }
+            }
+        })()
     }));
-    instanceStatus.appendChild(LogsBox());
     return instanceStatus;
 }
 

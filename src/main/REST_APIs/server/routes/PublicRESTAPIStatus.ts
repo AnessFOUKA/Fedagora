@@ -3,11 +3,11 @@ import { startPublicAPI, closePublicAPI } from "../../public/PublicAPI.js";
 
 const PublicRESTAPIStatus=express.Router();
 
-PublicRESTAPIStatus.get("/startPublicAPI",(req, res)=>{
+PublicRESTAPIStatus.get("/startPublicAPI",async (req, res)=>{
     try{
-        const attempt=startPublicAPI();
+        const attempt=await startPublicAPI();
         res.status(200).json({
-            "status":"success"
+            "status":attempt
         });
     }catch(error){
         if(error instanceof Error){
@@ -18,11 +18,11 @@ PublicRESTAPIStatus.get("/startPublicAPI",(req, res)=>{
     }
 });
 
-PublicRESTAPIStatus.get("/closePublicAPI",(req, res)=>{
+PublicRESTAPIStatus.get("/closePublicAPI",async(req, res)=>{
     try{
-        const attempt=closePublicAPI();
+        const attempt=await closePublicAPI();
         res.status(200).json({
-            "status":"success"
+            "status":attempt
         });
     }catch(error){
         if(error instanceof Error){

@@ -1,3 +1,3 @@
-import startServerAPI from "./REST_APIs/server/ServerAPI.js";
+import startServerAPI from "./server/REST/ServerRESTAPI.js";
 
 startServerAPI();

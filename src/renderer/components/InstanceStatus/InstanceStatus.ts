@@ -9,7 +9,8 @@ function InstanceStatus(): HTMLDivElement{
     instanceStatus.style.gap="1vh";
 
     const data={
-        togglePublicRestApiStatus:false
+        togglePublicRestApiStatus:false,
+        togglePublicWsApiStatus:false
     }
     
     function setDynamicDimensions(): void{
@@ -42,7 +43,23 @@ function InstanceStatus(): HTMLDivElement{
             )
         `,"rgb(255, 239, 208)",(toggleStatus: ()=>void)=>{
         (async()=>{
-            toggleStatus();
+            if(!data.togglePublicWsApiStatus){
+                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatus/start");
+                const response=await request.json();
+                console.log(response);
+                if(request.ok){
+                    toggleStatus();
+                    data.togglePublicWsApiStatus=true;
+                }
+            }else{
+                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatus/close");
+                const response=await request.json();
+                console.log(response);
+                if(request.ok){
+                    toggleStatus();
+                    data.togglePublicWsApiStatus=false;
+                }
+            }
         })()
     }));
     instanceStatus.appendChild(serverStatusTab("REST API","rgb(116, 202, 255)",`
@@ -54,7 +71,7 @@ function InstanceStatus(): HTMLDivElement{
         `,"rgb(209, 237, 255)",(toggleStatus: ()=>void)=>{
         (async()=>{
             if(!data.togglePublicRestApiStatus){
-                const request=await fetch("http://127.0.0.1:8080/PublicRESTAPIStatus/startPublicAPI");
+                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatus/start");
                 const response=await request.json();
                 console.log(response);
                 if(request.ok){
@@ -62,7 +79,7 @@ function InstanceStatus(): HTMLDivElement{
                     data.togglePublicRestApiStatus=true;
                 }
             }else{
-                const request=await fetch("http://127.0.0.1:8080/PublicRESTAPIStatus/closePublicAPI");
+                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatus/close");
                 const response=await request.json();
                 console.log(response);
                 if(request.ok){

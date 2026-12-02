@@ -1,11 +1,11 @@
 import express from "express"
-import { startPublicAPI, closePublicAPI } from "../../public/PublicAPI.js";
+import { startPublicRESTAPI, closePublicRESTAPI } from "../../../public/REST/PublicRESTAPI.js";
 
 const PublicRESTAPIStatus=express.Router();
 
-PublicRESTAPIStatus.get("/startPublicAPI",async (req, res)=>{
+PublicRESTAPIStatus.get("/start",async (req, res)=>{
     try{
-        const attempt=await startPublicAPI();
+        const attempt=await startPublicRESTAPI();
         res.status(200).json({
             "status":attempt
         });
@@ -18,9 +18,9 @@ PublicRESTAPIStatus.get("/startPublicAPI",async (req, res)=>{
     }
 });
 
-PublicRESTAPIStatus.get("/closePublicAPI",async(req, res)=>{
+PublicRESTAPIStatus.get("/close",async(req, res)=>{
     try{
-        const attempt=await closePublicAPI();
+        const attempt=await closePublicRESTAPI();
         res.status(200).json({
             "status":attempt
         });

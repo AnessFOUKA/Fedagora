@@ -1,12 +1,12 @@
 import StandardBox from "../Common/StandardBox.js";
 
 function InputBox(): HTMLDivElement{
-    const inputBox=StandardBox("60vw","23vh","2px solid rgb(255, 166, 0)","10px",
+    const inputBox=StandardBox("60vw","23vh","2px solid rgb(255, 211, 124)","10px",
         `
             linear-gradient(
                 0deg,
-                rgba(83, 54, 0, 0.46),
-                rgba(83, 54, 0, 0.46)
+                rgba(255, 170, 0, 0.03),
+                rgba(255, 170, 0, 0.03)
             )   
         `,
         {
@@ -15,11 +15,11 @@ function InputBox(): HTMLDivElement{
             backgroundColor:`
                 linear-gradient(
                     135deg,
-                    rgba(255, 166, 0, 0.458),
-                    rgba(255, 166, 0, 0)
+                    rgba(255, 170, 0, 0.169),
+                    rgba(255, 170, 0, 0)
                 )
             `,
-            border:"2px solid rgb(255, 166, 0)"
+            border:"2px solid rgb(255, 211, 124)"
         }
     );
 
@@ -30,6 +30,7 @@ function InputBox(): HTMLDivElement{
     mainZone.style.borderTopRightRadius="0px";
     mainZone.style.outline="none";
     mainZone.style.color="rgb(255, 255, 242)"
+    mainZone.style.border="0px solid black"
     mainZone.style.flexShrink="0";
 
     function setDynamicDimensions(): void{

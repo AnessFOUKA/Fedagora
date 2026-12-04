@@ -2,11 +2,11 @@ import StandardBox from "../Common/StandardBox.js";
 import StandardButton from "../Common/StandardButton.js";
 
 function ButtonsBox(): HTMLDivElement{
-    const buttonsBox=StandardBox("60vw","20vh","2px solid rgb(255, 0, 217)","10px",`
+    const buttonsBox=StandardBox("60vw","20vh","2px solid rgb(116, 202, 255)","10px",`
         linear-gradient(
             135deg,
-            rgba(255, 0, 217, 0.26),
-            rgba(255, 0, 217, 0)
+            rgba(0, 157, 255, 0.169),
+            rgba(0, 157, 255, 0)
         )
     `);
     buttonsBox.style.flexDirection="row";
@@ -23,7 +23,7 @@ function ButtonsBox(): HTMLDivElement{
             const button=StandardButton({
                 width:"20vw",
                 height:"8vh",
-                border:"2px solid rgb(255, 0, 217)",
+                border:"2px solid rgb(116, 202, 255)",
                 borderRadius:"10px",
                 backgroundColor:`
                     linear-gradient(

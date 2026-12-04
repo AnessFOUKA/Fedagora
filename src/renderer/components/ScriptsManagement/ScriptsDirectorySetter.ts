@@ -2,11 +2,11 @@ import StandardBox from "../Common/StandardBox.js";
 import StandardButton from "../Common/StandardButton.js";
 
 function DirectorySetter(): HTMLDivElement{
-    const directorySetter=StandardBox("60vw","15vh","2px solid rgb(0, 179, 255)","10px",`
+    const directorySetter=StandardBox("60vw","15vh","2px solid rgb(116, 202, 255)","10px",`
         linear-gradient(
             135deg,
-            rgba(0, 179, 255, 0.21),
-            rgba(0, 179, 255, 0)
+            rgba(0, 157, 255, 0.169),
+            rgba(0, 157, 255, 0)
         )
     `);
     directorySetter.style.flexDirection="row";
@@ -17,19 +17,19 @@ function DirectorySetter(): HTMLDivElement{
     inputBar.type="text";
     inputBar.style.flexShrink="0";
     inputBar.style.borderRadius="5px"
-    inputBar.style.border="2px solid rgb(0, 179, 255)";
-    inputBar.style.backgroundColor="rgba(0, 179, 255, 0.15)"
+    inputBar.style.border="2px solid rgb(116, 202, 255)";
+    inputBar.style.backgroundColor="rgba(116, 202, 255, 0.15)"
     inputBar.style.outline="none";
-    inputBar.style.color="rgb(217, 244, 255)";
+    inputBar.style.color="rgb(209, 237, 255)";
 
     const updateDirectory=StandardButton({
         width:"15vw",
         height:"5vh",
-        border: "2px solid rgb(0, 179, 255)",
+        border: "2px solid rgb(116, 202, 255)",
         borderRadius: "5px",
         backgroundColor: "linear-gradient(135deg,rgba(0,0,0,0),rgba(0,0,0,0))",
         text: "update directory",
-        textColor: "rgb(217, 244, 255)"
+        textColor: "rgb(209, 237, 255)"
     },()=>{});
     updateDirectory.style.flexDirection="0";
 

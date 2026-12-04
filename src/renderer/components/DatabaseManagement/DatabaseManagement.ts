@@ -8,7 +8,6 @@ function DatabaseManagement(): HTMLDivElement{
     databaseManagement.style.marginLeft="2vw";
     databaseManagement.style.marginTop="14vh";
     databaseManagement.style.marginBottom="14vh";
-    databaseManagement.style.justifyContent="center";
     databaseManagement.style.gap="1vh";
     databaseManagement.appendChild(OutputBox());
     databaseManagement.appendChild(InputBox());

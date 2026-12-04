@@ -16,7 +16,6 @@ function ScriptsManagement(): HTMLDivElement{
     scriptsManagement.style.marginTop="14vh";
     scriptsManagement.style.marginBottom="14vh";
     scriptsManagement.style.gap="1vh";
-    scriptsManagement.style.justifyContent="center";
 
 
     function setDynamicDimensions(): void{
@@ -52,11 +51,11 @@ function ScriptsManagement(): HTMLDivElement{
     const updateScriptsButton=StandardButton({
         width:"60vw",
         height:"10vh",
-        border: "2px solid rgb(191, 0, 255)",
+        border: "2px solid rgb(255, 211, 124)",
         borderRadius: "10px",
-        backgroundColor: "linear-gradient(135deg,rgba(191, 0, 255, 0.458),rgba(191, 0, 255, 0))",
+        backgroundColor: "linear-gradient(135deg,rgba(255, 170, 0, 0.169),rgba(255, 170, 0, 0))",
         text: "update scripts",
-        textColor: "rgb(249, 238, 255)"
+        textColor: "rgb(255, 250, 239)"
     },()=>{
     });
     updateScriptsButton.style.flexShrink="0";

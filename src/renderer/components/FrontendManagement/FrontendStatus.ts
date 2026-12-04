@@ -9,7 +9,7 @@ function FrontendStatus(): HTMLDivElement{
 
     const dynamicLabel=document.createElement("label");
     dynamicLabel.innerText="OFF";
-    dynamicLabel.style.color="red"
+    dynamicLabel.style.color="rgb(255, 183, 183)"
 
     frontendStatus.appendChild(staticLabel);
     frontendStatus.appendChild(dynamicLabel);

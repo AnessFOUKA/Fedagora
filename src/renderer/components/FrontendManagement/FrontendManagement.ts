@@ -4,7 +4,7 @@ import FrontendDirectorySetter from "./FrontendDirectorySetter.js";
 import FrontendStatus from "./FrontendStatus.js";
 
 function FrontendManagement(): HTMLDivElement{
-    const frontendManagement=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
+    const frontendManagement=StandardBox("60vw","70vh","2px solid rgba(0,0,0,0)","0px");
     frontendManagement.style.fontFamily="arial";
     frontendManagement.style.marginLeft="2vw";
     frontendManagement.style.marginTop="14vh";
@@ -23,9 +23,9 @@ function FrontendManagement(): HTMLDivElement{
     const frontendEnablerButton=StandardButton({
         width:"30vw",
         height:"10vh",
-        border:"2px solid  rgb(255, 242, 0)",
+        border:"2px solid  rgb(255, 211, 124)",
         borderRadius:"5px",
-        backgroundColor:"linear-gradient(135deg,rgba(255, 242, 0, 0.28),rgba(255, 242, 0, 0))",
+        backgroundColor:"linear-gradient(135deg,rgba(255, 170, 0, 0.169),rgba(255, 170, 0, 0))",
         text:"enable",
         textColor:"rgb(255, 254, 234)"
     },()=>{});

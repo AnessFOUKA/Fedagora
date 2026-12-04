@@ -41,10 +41,12 @@ export async function closePublicRESTAPI(): Promise<string | Error>{
                         PublicRESTAPIServer=null;
                         resolve(`public REST API closed successfully !`);
                     }else{
+                        console.log("public REST API failed to close");
                         reject(new Error("public REST API failed to close"));
                     }
                 });
             }else{
+                console.log("public REST API failed to close");
                 reject(new Error("public REST API failed to close"))
             }
         })

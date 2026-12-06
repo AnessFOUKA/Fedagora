@@ -1,9 +1,9 @@
 import { config } from "dotenv";
 import { WebSocketServer } from "ws";
 
-let PublicWebSocketAPI: WebSocketServer | null= null;
+export let PublicWebSocketAPI: WebSocketServer | null= null;
 
-export async function startPublicWebSocketAPI(): Promise<string | Error>{
+export async function startPublicWebSocketAPI(): Promise<string>{
     config();
     const PublicWebSocketAPIPort=process.env.PUBLIC_WS_API_PORT;
     
@@ -29,7 +29,7 @@ export async function startPublicWebSocketAPI(): Promise<string | Error>{
     }
 }
 
-export async function closePublicWebSocketAPI(): Promise<string | Error>{
+export async function closePublicWebSocketAPI(): Promise<string>{
     try{
         return await new Promise((resolve,reject)=>{
             if(PublicWebSocketAPI){
@@ -39,13 +39,13 @@ export async function closePublicWebSocketAPI(): Promise<string | Error>{
                         console.log("public WS API closed successfully");
                         resolve("public WS API closed successfully");
                     }else{
-                        console.log("public WS API failed to close");
-                        reject(new Error("public WS API failed to close"));
+                        console.log(`public WS API failed to close : ${error.message}`);
+                        reject(new Error(`public WS API failed to close : ${error.message}`));
                     }
                 })
             }else{
-                console.log("public WS API failed to close");
-                reject(new Error("public WS API failed to close"));
+                console.log("public WS API failed to close : public WS API was not opened");
+                reject(new Error("public WS API failed to close : public WS API was not opened"));
             }
         });
     }catch(error){

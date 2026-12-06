@@ -9,7 +9,7 @@ PublicRESTAPI.use(cors());
 
 let PublicRESTAPIServer: http.Server | null=null;
 
-export async function startPublicRESTAPI(): Promise<string | Error>{
+export async function startPublicRESTAPI(): Promise<string>{
     config();
     const publicRESTAPIPort=process.env.PUBLIC_REST_API_PORT;
     
@@ -31,7 +31,7 @@ export async function startPublicRESTAPI(): Promise<string | Error>{
     }
 }
 
-export async function closePublicRESTAPI(): Promise<string | Error>{
+export async function closePublicRESTAPI(): Promise<string>{
     try{
         return await new Promise((resolve,reject)=>{
             if(PublicRESTAPIServer){
@@ -41,13 +41,13 @@ export async function closePublicRESTAPI(): Promise<string | Error>{
                         PublicRESTAPIServer=null;
                         resolve(`public REST API closed successfully !`);
                     }else{
-                        console.log("public REST API failed to close");
-                        reject(new Error("public REST API failed to close"));
+                        console.log(`public REST API failed to close : ${error.message}`);
+                        reject(new Error(`public REST API failed to close : ${error.message}`));
                     }
                 });
             }else{
-                console.log("public REST API failed to close");
-                reject(new Error("public REST API failed to close"))
+                console.log("public REST API failed to close : public REST API was not opened");
+                reject(new Error("public REST API failed to close : public REST API was not opened"))
             }
         })
     }catch(error){

@@ -1,3 +1,4 @@
+import { DatabaseQuery, setDatabaseQuery } from "../../Stores/DatabaseManagementStore.js";
 import StandardBox from "../Common/StandardBox.js";
 
 function InputBox(): HTMLDivElement{
@@ -31,7 +32,13 @@ function InputBox(): HTMLDivElement{
     mainZone.style.outline="none";
     mainZone.style.color="rgb(255, 255, 242)"
     mainZone.style.border="0px solid black"
+    mainZone.style.scrollbarWidth = "thin";
+    mainZone.style.scrollbarColor = "rgb(255, 211, 124) transparent";
     mainZone.style.flexShrink="0";
+    mainZone.value=DatabaseQuery;
+    mainZone.addEventListener("input",(ev: InputEvent)=>{
+        setDatabaseQuery(mainZone.value);
+    });
 
     function setDynamicDimensions(): void{
         if(window.innerHeight<544){

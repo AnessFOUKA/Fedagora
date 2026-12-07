@@ -1,3 +1,4 @@
+import { logs } from "../../Stores/InstanceStatusStore.js";
 import StandardBox from "../Common/StandardBox.js";
 
 function LogsBox(): HTMLDivElement{
@@ -38,18 +39,27 @@ function LogsBox(): HTMLDivElement{
     logsElement.style.color="rgb(240, 215, 255)";
     logsElement.style.fontFamily="arial";
 
-    function writeLog(log: string): void{
+    function createLogDomElement(log: string): void{
         const logElement=document.createElement("label");
         logElement.innerText=log;
         logElement.style.flexShrink="0";
         logsElement.appendChild(logElement);
-    }   
+    }
 
-    logsBox.addEventListener("logReceivedEvent",(data: Event)=>{
-        if(data instanceof CustomEvent){
-            writeLog(data.detail.receivedLog);
+    for(const log of logs){
+        createLogDomElement(log);
+    }
+
+    document.addEventListener("addLog",(event: Event)=>{
+        if(event instanceof CustomEvent){
+            createLogDomElement(event.detail.logText);
         }
     });
+
+    document.addEventListener("onFirstLogRemoved",(event: Event)=>{
+        const childToRemove=logsElement.children.item(0);
+        if(childToRemove!=null)logsElement.removeChild(childToRemove);
+    })
 
     logsBox.appendChild(logsElement);
     

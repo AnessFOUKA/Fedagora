@@ -3,16 +3,18 @@ import cors from "cors"
 import { config } from "dotenv";
 import { fileURLToPath } from "node:url";
 import { join, dirname } from "node:path"
-import PublicRESTAPIStatus from "./routes/PublicRESTAPIStatus.js";
+import PublicRESTAPIStatusRoute from "./routes/PublicRESTAPIStatusRoute.js";
 import { Server } from "http"
-import PublicWSAPIStatus from "./routes/PublicWSAPIStatus.js";
+import PublicWSAPIStatusRoute from "./routes/PublicWSAPIStatusRoute.js";
+import DatabaseRoute from "./routes/DatabaseRoute.js";
 
 const api=express();
 api.use(cors());
 api.use(express.json());
 api.use("/serverFrontend",express.static(join(dirname(fileURLToPath(import.meta.url)),"../../../renderer")));
-api.use("/PublicRESTAPIStatus",PublicRESTAPIStatus);
-api.use("/PublicWSAPIStatus",PublicWSAPIStatus);
+api.use("/PublicRESTAPIStatusRoute",PublicRESTAPIStatusRoute);
+api.use("/PublicWSAPIStatusRoute",PublicWSAPIStatusRoute);
+api.use("/DatabaseRoute",DatabaseRoute);
 
 let ServerREST: Server | null=null;
 

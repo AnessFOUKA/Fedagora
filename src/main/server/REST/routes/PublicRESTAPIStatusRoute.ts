@@ -1,9 +1,9 @@
 import express from "express"
 import { startPublicRESTAPI, closePublicRESTAPI } from "../../../public/REST/PublicRESTAPI.js";
 
-const PublicRESTAPIStatus=express.Router();
+const PublicRESTAPIStatusRoute=express.Router();
 
-PublicRESTAPIStatus.get("/start",async (req, res)=>{
+PublicRESTAPIStatusRoute.get("/start",async (req, res)=>{
     try{
         const attempt=await startPublicRESTAPI();
         res.status(200).json({
@@ -18,7 +18,7 @@ PublicRESTAPIStatus.get("/start",async (req, res)=>{
     }
 });
 
-PublicRESTAPIStatus.get("/close",async(req, res)=>{
+PublicRESTAPIStatusRoute.get("/close",async(req, res)=>{
     try{
         const attempt=await closePublicRESTAPI();
         res.status(200).json({
@@ -33,4 +33,4 @@ PublicRESTAPIStatus.get("/close",async(req, res)=>{
     }
 });
 
-export default PublicRESTAPIStatus;
+export default PublicRESTAPIStatusRoute;

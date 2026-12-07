@@ -1,9 +1,9 @@
 import express from "express"
 import { closePublicWebSocketAPI, startPublicWebSocketAPI } from "../../../public/WS/PublicWebSocketAPI.js";
 
-const PublicWSAPIStatus=express.Router();
+const PublicWSAPIStatusRoute=express.Router();
 
-PublicWSAPIStatus.get("/start",async (req, res)=>{
+PublicWSAPIStatusRoute.get("/start",async (req, res)=>{
     try{
             const attempt=await startPublicWebSocketAPI();
             res.status(200).json({
@@ -18,7 +18,7 @@ PublicWSAPIStatus.get("/start",async (req, res)=>{
         }
 });
 
-PublicWSAPIStatus.get("/close",async (req, res)=>{
+PublicWSAPIStatusRoute.get("/close",async (req, res)=>{
     try{
         const attempt=await closePublicWebSocketAPI();
         res.status(200).json({
@@ -33,4 +33,4 @@ PublicWSAPIStatus.get("/close",async (req, res)=>{
     }
 });
 
-export default PublicWSAPIStatus;
+export default PublicWSAPIStatusRoute;

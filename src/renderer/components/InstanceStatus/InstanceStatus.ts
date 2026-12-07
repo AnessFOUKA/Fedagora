@@ -1,28 +1,16 @@
 import StandardBox from "../Common/StandardBox.js";
 import LogsBox from "./LogsBox.js";
 import serverStatusTab from "./serverStatusTab.js";
+import {addLog, APIsStatus} from "../../Stores/InstanceStatusStore.js";
 
 function InstanceStatus(): HTMLDivElement{
     const logsBox=LogsBox();
-
-    function createReceivedLogEvent(log: string): CustomEvent{
-        return new CustomEvent("logReceivedEvent",{
-            detail:{
-                "receivedLog":log
-            }
-        });
-    }
 
     const instanceStatus=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
     instanceStatus.style.marginLeft="2vw";
     instanceStatus.style.marginTop="14vh";
     instanceStatus.style.marginBottom="14vh";
     instanceStatus.style.gap="1vh";
-
-    const data={
-        togglePublicRestApiStatus:false,
-        togglePublicWsApiStatus:false
-    }
     
     function setDynamicDimensions(): void{
         if(window.innerWidth<960){
@@ -52,29 +40,25 @@ function InstanceStatus(): HTMLDivElement{
                 rgba(255, 170, 0, 0.169),
                 rgba(255, 170, 0, 0)
             )
-        `,"rgb(255, 239, 208)",(toggleStatus: ()=>void)=>{
+        `,"rgb(255, 239, 208)","togglePublicWsApiStatus",(toggleStatus: ()=>void)=>{
         (async()=>{
-            if(!data.togglePublicWsApiStatus){
-                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatus/start");
+            if(!APIsStatus.togglePublicWsApiStatus){
+                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatusRoute/start");
                 const response=await request.json();
                 console.log(response);
-                const receivedLogEvent=createReceivedLogEvent(`Public WS API : ${response.status}`);
-
-                logsBox.dispatchEvent(receivedLogEvent);
+                addLog(`WS API: ${response.status}`);
                 if(request.ok){
                     toggleStatus();
-                    data.togglePublicWsApiStatus=true;
+                    APIsStatus.togglePublicWsApiStatus=true;
                 }
             }else{
-                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatus/close");
+                const request=await fetch("http://127.0.0.1:8000/PublicWSAPIStatusRoute/close");
                 const response=await request.json();
                 console.log(response);
-                const receivedLogEvent=createReceivedLogEvent(`Public WS API : ${response.status}`);
-
-                logsBox.dispatchEvent(receivedLogEvent);
+                addLog(`WS API: ${response.status}`);
                 if(request.ok){
                     toggleStatus();
-                    data.togglePublicWsApiStatus=false;
+                    APIsStatus.togglePublicWsApiStatus=false;
                 }
             }
         })()
@@ -85,29 +69,25 @@ function InstanceStatus(): HTMLDivElement{
                 rgba(0, 157, 255, 0.169),
                 rgba(0, 157, 255, 0)
             )
-        `,"rgb(209, 237, 255)",(toggleStatus: ()=>void)=>{
+        `,"rgb(209, 237, 255)","togglePublicRestApiStatus",(toggleStatus: ()=>void)=>{
         (async()=>{
-            if(!data.togglePublicRestApiStatus){
-                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatus/start");
+            if(!APIsStatus.togglePublicRestApiStatus){
+                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatusRoute/start");
                 const response=await request.json();
                 console.log(response);
-                const receivedLogEvent=createReceivedLogEvent(`Public REST API : ${response.status}`);
-
-                logsBox.dispatchEvent(receivedLogEvent);
+                addLog(`REST API: ${response.status}`);
                 if(request.ok){
                     toggleStatus();
-                    data.togglePublicRestApiStatus=true;
+                    APIsStatus.togglePublicRestApiStatus=true;
                 }
             }else{
-                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatus/close");
+                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatusRoute/close");
                 const response=await request.json();
                 console.log(response);
-                const receivedLogEvent=createReceivedLogEvent(`Public REST API : ${response.status}`);
-
-                logsBox.dispatchEvent(receivedLogEvent);
+                addLog(`REST API: ${response.status}`);
                 if(request.ok){
                     toggleStatus();
-                    data.togglePublicRestApiStatus=false;
+                    APIsStatus.togglePublicRestApiStatus=false;
                 }
             }
         })()

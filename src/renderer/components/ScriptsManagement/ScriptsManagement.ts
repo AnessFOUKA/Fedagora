@@ -1,13 +1,6 @@
 import StandardBox from "../Common/StandardBox.js";
 import StandardButton from "../Common/StandardButton.js";
-import DirectorySetter from "./ScriptsDirectorySetter.js";
 import ScriptsList from "./ScriptsList.js";
-
-declare global{
-    interface Window{
-        IpcAPI:{}
-    }
-}
 
 function ScriptsManagement(): HTMLDivElement{
     const scriptsManagement=StandardBox("60vw","70vh","2px solid rgb(0,0,0,0)","0px");
@@ -39,15 +32,6 @@ function ScriptsManagement(): HTMLDivElement{
     setDynamicDimensions();
     window.addEventListener("resize",setDynamicDimensions);
 
-    const data={
-        scriptsDirectoryPath:"aaa"
-    }
-
-    const scriptsDirectoryLabel=document.createElement("label");
-    scriptsDirectoryLabel.innerText=`scripts directory: ${data.scriptsDirectoryPath}`;
-    scriptsDirectoryLabel.style.flexShrink="0";
-    scriptsDirectoryLabel.style.color="white";
-
     const updateScriptsButton=StandardButton({
         width:"60vw",
         height:"10vh",
@@ -60,8 +44,6 @@ function ScriptsManagement(): HTMLDivElement{
     });
     updateScriptsButton.style.flexShrink="0";
 
-    scriptsManagement.appendChild(scriptsDirectoryLabel);
-    scriptsManagement.appendChild(DirectorySetter());
     scriptsManagement.appendChild(ScriptsList());
     scriptsManagement.appendChild(updateScriptsButton);
     return scriptsManagement;

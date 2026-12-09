@@ -7,14 +7,17 @@ import PublicRESTAPIStatusRoute from "./routes/PublicRESTAPIStatusRoute.js";
 import { Server } from "http"
 import PublicWSAPIStatusRoute from "./routes/PublicWSAPIStatusRoute.js";
 import DatabaseRoute from "./routes/DatabaseRoute.js";
+import ScriptsManagementRoute from "./routes/ScriptsManagementRoute.js";
 
 const api=express();
 api.use(cors());
 api.use(express.json());
+
 api.use("/serverFrontend",express.static(join(dirname(fileURLToPath(import.meta.url)),"../../../renderer")));
 api.use("/PublicRESTAPIStatusRoute",PublicRESTAPIStatusRoute);
 api.use("/PublicWSAPIStatusRoute",PublicWSAPIStatusRoute);
 api.use("/DatabaseRoute",DatabaseRoute);
+api.use("/ScriptsManagementRoute",ScriptsManagementRoute);
 
 let ServerREST: Server | null=null;
 

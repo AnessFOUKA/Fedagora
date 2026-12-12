@@ -24,7 +24,7 @@ function OutputBox(): HTMLDivElement{
         }
     );
 
-    const mainZone=StandardBox("59vw","17.82vh","0px solid transparent","10px");
+    const mainZone=StandardBox("59vw","17vh","0px solid transparent","10px");
     mainZone.style.flexShrink="0";
     mainZone.style.flexDirection = "column";
     mainZone.style.overflow = "auto";

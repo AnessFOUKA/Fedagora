@@ -1,5 +1,7 @@
+import { clearScriptsList, getScripts } from "../../Stores/ScriptsListStore.js";
 import StandardBox from "../Common/StandardBox.js";
 import StandardButton from "../Common/StandardButton.js";
+import ScriptComponent from "./ScriptComponent.js";
 import ScriptsList from "./ScriptsList.js";
 
 function ScriptsManagement(): HTMLDivElement{
@@ -41,6 +43,8 @@ function ScriptsManagement(): HTMLDivElement{
         text: "update scripts",
         textColor: "rgb(255, 250, 239)"
     },()=>{
+        clearScriptsList();
+        getScripts(ScriptComponent);
     });
     updateScriptsButton.style.flexShrink="0";
 

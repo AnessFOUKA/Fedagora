@@ -2,19 +2,24 @@ import express from "express"
 import fs from "fs/promises"
 import { join } from "node:path";
 
-async function getScriptsFilenames(folderName: string): Promise<string[]>{
+interface ScriptData{
+    name: string,
+    status: boolean
+};
+
+async function getScriptsDatas(folderName: string): Promise<ScriptData[]>{
     try{
-        let filenames: string[]=[];
+        let scriptsDatas: ScriptData[]=[];
         const folder=await fs.opendir(folderName);
         for await(let unit of folder){
             const filepath=join(folderName,unit.name);
             if(unit.isDirectory()){
-                filenames=filenames.concat(await getScriptsFilenames(filepath));
+                scriptsDatas=scriptsDatas.concat(await getScriptsDatas(filepath));
             }else{
-                filenames.push(filepath);
+                scriptsDatas.push({name:filepath, status:false});
             }
         }
-        return filenames;
+        return scriptsDatas;
     }catch(error){
         throw error;
     }
@@ -22,11 +27,11 @@ async function getScriptsFilenames(folderName: string): Promise<string[]>{
 
 const ScriptsManagementRoute=express.Router();
 
-ScriptsManagementRoute.get("/getScriptsFilenames",async (req, res)=>{
+ScriptsManagementRoute.get("/getScriptsDatas",async (req, res)=>{
     try{
-        const scriptsFilenames=await getScriptsFilenames("./scripts");
+        const scriptsDatas=await getScriptsDatas("./scripts");
         res.status(200).json({
-            "status":scriptsFilenames
+            "status":JSON.stringify(scriptsDatas)
         });
     }catch(error){
         if(error instanceof Error){

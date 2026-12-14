@@ -1,11 +1,7 @@
 import express from "express"
 import fs from "fs/promises"
 import { join } from "node:path";
-
-interface ScriptData{
-    name: string,
-    status: boolean
-};
+import { type ScriptData } from "../../../types.js";
 
 async function getScriptsDatas(folderName: string): Promise<ScriptData[]>{
     try{
@@ -31,7 +27,7 @@ ScriptsManagementRoute.get("/getScriptsDatas",async (req, res)=>{
     try{
         const scriptsDatas=await getScriptsDatas("./scripts");
         res.status(200).json({
-            "status":JSON.stringify(scriptsDatas)
+            "status":scriptsDatas
         });
     }catch(error){
         if(error instanceof Error){

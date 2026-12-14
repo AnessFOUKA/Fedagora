@@ -1,14 +1,5 @@
+import type { ButtonGraphicAttributes } from "../../types.js";
 import StandardBox from "./StandardBox.js";
-
-interface ButtonGraphicAttributes{
-    width: string;
-    height: string;
-    border: string;
-    borderRadius: string;
-    backgroundColor: string;
-    text: string;
-    textColor: string;
-};
 
 function StandardButton(buttonGraphicAttributes: ButtonGraphicAttributes, callback:()=>void): HTMLDivElement{
     const standardButton=StandardBox(buttonGraphicAttributes.width,buttonGraphicAttributes.height,buttonGraphicAttributes.border,buttonGraphicAttributes.borderRadius,buttonGraphicAttributes.backgroundColor);

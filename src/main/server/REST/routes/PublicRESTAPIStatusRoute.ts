@@ -3,9 +3,9 @@ import { startPublicRESTAPI, closePublicRESTAPI } from "../../../public/REST/Pub
 
 const PublicRESTAPIStatusRoute=express.Router();
 
-PublicRESTAPIStatusRoute.get("/start",async (req, res)=>{
+PublicRESTAPIStatusRoute.post("/start",async (req, res)=>{
     try{
-        const attempt=await startPublicRESTAPI();
+        const attempt=await startPublicRESTAPI(req.body.scripts);
         res.status(200).json({
             "status":attempt
         });

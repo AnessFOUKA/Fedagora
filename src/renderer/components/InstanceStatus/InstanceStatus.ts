@@ -2,6 +2,7 @@ import StandardBox from "../Common/StandardBox.js";
 import LogsBox from "./LogsBox.js";
 import serverStatusTab from "./serverStatusTab.js";
 import {addLog, APIsStatus} from "../../Stores/InstanceStatusStore.js";
+import { getScriptsDatas } from "../../Stores/ScriptsListStore.js";
 
 function InstanceStatus(): HTMLDivElement{
     const logsBox=LogsBox();
@@ -72,7 +73,15 @@ function InstanceStatus(): HTMLDivElement{
         `,"rgb(209, 237, 255)","togglePublicRestApiStatus",(toggleStatus: ()=>void)=>{
         (async()=>{
             if(!APIsStatus.togglePublicRestApiStatus){
-                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatusRoute/start");
+                const request=await fetch("http://127.0.0.1:8000/PublicRESTAPIStatusRoute/start",{
+                    method:"POST",
+                    headers:{
+                        "Content-Type":"application/json"
+                    },
+                    body:JSON.stringify({
+                        scripts:getScriptsDatas()
+                    })
+                });
                 const response=await request.json();
                 console.log(response);
                 addLog(`REST API: ${response.status}`);

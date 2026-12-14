@@ -1,7 +1,4 @@
-export interface ScriptData{
-    name: string,
-    status: boolean
-}
+import { type ScriptData } from "../types.js";
 
 let scripts: Map<HTMLDivElement, ScriptData>=new Map<HTMLDivElement,ScriptData>();
 
@@ -39,14 +36,16 @@ export async function getScripts(domConstructor: ()=>HTMLDivElement): Promise<vo
         const request=await fetch("http://127.0.0.1:8000/ScriptsManagementRoute/getScriptsDatas");
         const response=await request.json();
         if(request.ok){
-            console.log(JSON.parse(response.status));
-            for(let scriptFilename of JSON.parse(response.status)){
-                let scriptName: string=scriptFilename.name;
-                let scriptStatus: boolean=scriptFilename.status;
-                addScript({name:scriptName, status: scriptStatus},domConstructor());
+            for(let scriptFilename of response.status){
+                let scriptDataTrueType: ScriptData=scriptFilename;
+                addScript(scriptDataTrueType,domConstructor());
             }
         }
     }catch(error){
         throw error;
     }
+}
+
+export function getScriptsDatas(): ScriptData[]{
+    return scripts.values().toArray();
 }

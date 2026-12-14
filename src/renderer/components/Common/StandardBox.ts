@@ -1,9 +1,4 @@
-interface TitleAttributes{
-    text: string;
-    backgroundColor: string;
-    border: string;
-    textColor: string;
-};
+import { type TitleAttributes } from "../../types.js";
 
 function StandardBox(width: string, height: string, border: string | null=null, borderRadius: string | null=null, boxBackground: string | null=null, titleAttributes: TitleAttributes | null=null): HTMLDivElement{
     const standardBox=document.createElement("div");

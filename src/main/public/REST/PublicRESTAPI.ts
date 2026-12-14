@@ -4,6 +4,7 @@ import { config } from "dotenv";
 import http from "http";
 import { type LimitedRESTMainFunction, type RESTMainFunctions, type RootRESTMainFunction, type ScriptData } from "../../types.js";
 import { pathToFileURL } from "url";
+import { callbackAPIRootMethods } from "../../CallbackAPI.js";
 
 const PublicRESTAPI=express();
 PublicRESTAPI.use(express.json());

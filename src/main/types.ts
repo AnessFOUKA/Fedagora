@@ -3,26 +3,38 @@ export interface ScriptData{
     status: boolean
 };
 
+/*
+set
+unset
+call
 
-type ScriptCallback=(...attributes: any)=>any;
-type CallbackAPI = Record<string,ScriptCallback>;
-//créer le crud puis créer les évenements
-//type d'évènement : before<action>, after<action>
-export interface LimitedCallbackAPIMethods{
-    call: (name: string, ...attr: any)=>any;
-    beforeCall: ()=>void,
-    afterCall: ()=>void
+before call
+after call
+*/
+export type LifeCycleCallback=()=>void;
 
-}
+export type Callback=(...args: any[])=>any;
 
-export interface RootCallbackAPIMethods extends LimitedCallbackAPIMethods{
-    set: (name: string, scriptCallback: ScriptCallback)=>void
-    beforeSet: ()=>void,
-    afterSet: ()=>void,
-    unset: (name: string)=>void;
-    beforeUnset: ()=>void,
-    afterUnset: ()=>void
-}
+export interface CallbackAPIEntry{
+    beforeCall:LifeCycleCallback,
+    afterCall:LifeCycleCallback,
+    onCall:Callback
+};
+
+export type CallbackAPI=Record<string,CallbackAPIEntry>;
+
+export interface CallbackAPILimitedMethods{
+    call: (name: string, ...args: any)=>any,
+    beforeCall: (name: string, callback: LifeCycleCallback)=>void,
+    afterCall: (name: string, callback: LifeCycleCallback)=>void
+};
+
+export interface CallbackAPIRootMethods extends CallbackAPILimitedMethods{
+    set: (name: string, callback: Callback)=>void,
+    unset: (name: string)=>void
+};
+
+
 
 export type RootRESTMainFunction=()=>void;
 
